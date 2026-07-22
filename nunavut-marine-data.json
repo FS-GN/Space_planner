@@ -1,0 +1,5630 @@
+{
+ "waterbodies": [
+  {
+   "code": "SB004",
+   "num": "1",
+   "name": "Agnew River Area Ilaunnallic Bay",
+   "region": "Central Arctic",
+   "lat": 70.6667,
+   "lon": -92.6667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "PB002",
+   "num": "2",
+   "name": "Arrowsmith River",
+   "region": "Central Arctic",
+   "lat": 68.3833,
+   "lon": -90.2833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "GH001",
+   "num": "2.1",
+   "name": "Back River",
+   "region": "Central Arctic",
+   "lat": 67.25,
+   "lon": -95.25,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "PB004",
+   "num": "3",
+   "name": "Becher River",
+   "region": "Central Arctic",
+   "lat": 68.75,
+   "lon": -90.1333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CB023",
+   "num": "4",
+   "name": "Buffit Lake",
+   "region": "Central Arctic",
+   "lat": 69.7167,
+   "lon": -106.9167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1200
+  },
+  {
+   "code": "CB024",
+   "num": "5",
+   "name": "Casey Lake",
+   "region": "Central Arctic",
+   "lat": 69.6167,
+   "lon": -107.8333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3400
+  },
+  {
+   "code": "CR001",
+   "num": "6",
+   "name": "Coppermine River",
+   "region": "Central Arctic",
+   "lat": 67.8167,
+   "lon": -115.0667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 600
+  },
+  {
+   "code": "RI031",
+   "num": "7",
+   "name": "Curtis River (Committee Bay)",
+   "region": "Central Arctic",
+   "lat": 67.2,
+   "lon": -87.4667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CB143",
+   "num": "8",
+   "name": "Ekalluk Lake",
+   "region": "Central Arctic",
+   "lat": 69.75,
+   "lon": -104.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB006",
+   "num": "9",
+   "name": "Ekalluk River",
+   "region": "Central Arctic",
+   "lat": 69.4167,
+   "lon": -106.2833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 14500
+  },
+  {
+   "code": "CB001",
+   "num": "10",
+   "name": "Ellice River",
+   "region": "Central Arctic",
+   "lat": 68.05,
+   "lon": -104.0,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB025",
+   "num": "11",
+   "name": "Ferguson Lake",
+   "region": "Central Arctic",
+   "lat": 69.4167,
+   "lon": -105.5,
+   "species": "Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 11200
+  },
+  {
+   "code": "CB026",
+   "num": "12",
+   "name": "Flying Horse Lake",
+   "region": "Central Arctic",
+   "lat": 69.7833,
+   "lon": -105.2,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4100
+  },
+  {
+   "code": "CB004",
+   "num": "13",
+   "name": "Halovik River (30 Mi. R.)",
+   "region": "Central Arctic",
+   "lat": 69.1667,
+   "lon": -107.0667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "GH006",
+   "num": "13.1",
+   "name": "Hayes River",
+   "region": "Central Arctic",
+   "lat": 67.1333,
+   "lon": -95.2833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CB005",
+   "num": "14",
+   "name": "Jayco River, Albert Edward Bay",
+   "region": "Central Arctic",
+   "lat": 69.5667,
+   "lon": -103.35,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 13600
+  },
+  {
+   "code": "HM002",
+   "num": "16",
+   "name": "Kagloryuak River",
+   "region": "Central Arctic",
+   "lat": 70.3,
+   "lon": -111.4,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "GH007",
+   "num": "16.1",
+   "name": "Kaleet River",
+   "region": "Central Arctic",
+   "lat": 67.6667,
+   "lon": -97.1833,
+   "species": "Arctic Cisco",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "PB009",
+   "num": "17",
+   "name": "Keith Bay (Committee Bay)",
+   "region": "Central Arctic",
+   "lat": 68.25,
+   "lon": -88.25,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "PB001",
+   "num": "18",
+   "name": "Kellett River",
+   "region": "Central Arctic",
+   "lat": 68.35,
+   "lon": -90.1167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB028",
+   "num": "19",
+   "name": "Kitiga Lake",
+   "region": "Central Arctic",
+   "lat": 69.25,
+   "lon": -105.6667,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6400
+  },
+  {
+   "code": "CB029",
+   "num": "20",
+   "name": "Kulgayuk River (Dease Pt.)",
+   "region": "Central Arctic",
+   "lat": 68.2667,
+   "lon": -105.05,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 11400
+  },
+  {
+   "code": "HM009",
+   "num": "21",
+   "name": "Kuujjuar River, Minto Inlet Area",
+   "region": "Central Arctic",
+   "lat": 71.2667,
+   "lon": -116.8,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 600
+  },
+  {
+   "code": "CB003",
+   "num": "22",
+   "name": "Lauchlan River (Byron Bay)",
+   "region": "Central Arctic",
+   "lat": 68.9333,
+   "lon": -108.5,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "SB005",
+   "num": "23",
+   "name": "Lord Lindsay Lake",
+   "region": "Central Arctic",
+   "lat": 70.1667,
+   "lon": -92.4167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3000
+  },
+  {
+   "code": "CB030",
+   "num": "24",
+   "name": "Merkley Lake",
+   "region": "Central Arctic",
+   "lat": 69.75,
+   "lon": -107.6667,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 5500
+  },
+  {
+   "code": "",
+   "num": "",
+   "name": "GHOO4 25.Murchison River",
+   "region": "Central Arctic",
+   "lat": 68.5833,
+   "lon": -93.5,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB009",
+   "num": "26",
+   "name": "Norway Bay River Area",
+   "region": "Central Arctic",
+   "lat": 71.0833,
+   "lon": -104.55,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CB010",
+   "num": "27",
+   "name": "Paliryuak (Surrey) River",
+   "region": "Central Arctic",
+   "lat": 69.45,
+   "lon": -106.6667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB031",
+   "num": "28",
+   "name": "Pangtium Lake",
+   "region": "Central Arctic",
+   "lat": 69.7,
+   "lon": -106.3667,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB002",
+   "num": "29",
+   "name": "Perry River",
+   "region": "Central Arctic",
+   "lat": 67.7167,
+   "lon": -102.1667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "GH010",
+   "num": "30",
+   "name": "Port Parry Area",
+   "region": "Central Arctic",
+   "lat": 69.6667,
+   "lon": -97.3333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "CB032",
+   "num": "31",
+   "name": "Shead Lake",
+   "region": "Central Arctic",
+   "lat": 69.6667,
+   "lon": -108.4,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CB007",
+   "num": "32",
+   "name": "Simpson River",
+   "region": "Central Arctic",
+   "lat": 67.8,
+   "lon": -100.75,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "RB006",
+   "num": "33",
+   "name": "Stanwell-Fletcher Lake",
+   "region": "Central Arctic",
+   "lat": 72.65,
+   "lon": -94.6833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "CB033",
+   "num": "34",
+   "name": "Surrey Lake",
+   "region": "Central Arctic",
+   "lat": 69.6667,
+   "lon": -107.2167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB034",
+   "num": "35",
+   "name": "Tahoe Lake",
+   "region": "Central Arctic",
+   "lat": 70.25,
+   "lon": -108.75,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "SH001",
+   "num": "36",
+   "name": "Thomsen River Area Banks Island",
+   "region": "Central Arctic",
+   "lat": 74.1333,
+   "lon": -119.9667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB035",
+   "num": "37",
+   "name": "Toassie Lake",
+   "region": "Central Arctic",
+   "lat": 69.6833,
+   "lon": -106.65,
+   "species": "Whitefish and Arctic Cisco",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "CB036",
+   "num": "38",
+   "name": "Washburn Lake",
+   "region": "Central Arctic",
+   "lat": 70.0833,
+   "lon": -107.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 14500
+  },
+  {
+   "code": "CB037",
+   "num": "39",
+   "name": "Wickware Lake",
+   "region": "Central Arctic",
+   "lat": 69.8,
+   "lon": -108.4167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4100
+  },
+  {
+   "code": "CB038",
+   "num": "40",
+   "name": "Unnamed River, east of Ellice River",
+   "region": "Central Arctic",
+   "lat": 67.8833,
+   "lon": -103.1167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 11400
+  },
+  {
+   "code": "CB039",
+   "num": "41",
+   "name": "Unnamed River (Dease Pt.)",
+   "region": "Central Arctic",
+   "lat": 68.2667,
+   "lon": -104.9667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB040",
+   "num": "42",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 68.9167,
+   "lon": -104.8833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB041",
+   "num": "43",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 68.95,
+   "lon": -104.2833,
+   "species": "Lake Trout, Whitefish and Arctic char (landlocked)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2700
+  },
+  {
+   "code": "CB042",
+   "num": "44",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 68.95,
+   "lon": -104.75,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "CB043",
+   "num": "45",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 68.95,
+   "lon": -104.9667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB044",
+   "num": "46",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0,
+   "lon": -104.3667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 600
+  },
+  {
+   "code": "CB045",
+   "num": "47",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0167,
+   "lon": -104.6333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB046",
+   "num": "48",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0333,
+   "lon": -103.2833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB047",
+   "num": "49",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.05,
+   "lon": -104.7833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "CB0478",
+   "num": "50",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0667,
+   "lon": -103.0167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1600
+  },
+  {
+   "code": "CB049",
+   "num": "51",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0667,
+   "lon": -103.2333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2200
+  },
+  {
+   "code": "CB050",
+   "num": "52",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0667,
+   "lon": -103.9167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1500
+  },
+  {
+   "code": "CB051",
+   "num": "53",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0667,
+   "lon": -104.3333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB052",
+   "num": "54",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0667,
+   "lon": -104.7833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "CB053",
+   "num": "55",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0833,
+   "lon": -104.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1800
+  },
+  {
+   "code": "CBO54",
+   "num": "56",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.0833,
+   "lon": -104.6667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2100
+  },
+  {
+   "code": "CB055",
+   "num": "57",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.1,
+   "lon": -103.6667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB056",
+   "num": "58",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.1,
+   "lon": -104.0,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB057",
+   "num": "59",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.1,
+   "lon": -104.6667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2100
+  },
+  {
+   "code": "CB058",
+   "num": "60",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.1167,
+   "lon": -104.8333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB059",
+   "num": "61",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.15,
+   "lon": -102.95,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2600
+  },
+  {
+   "code": "CB060",
+   "num": "62",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.15,
+   "lon": -104.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "CB061",
+   "num": "63",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.15,
+   "lon": -104.7,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB062",
+   "num": "64",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.15,
+   "lon": -105.3333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB063",
+   "num": "65",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.1833,
+   "lon": -103.9167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB064",
+   "num": "66",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.1833,
+   "lon": -105.4,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB065",
+   "num": "67",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2,
+   "lon": -103.8333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1500
+  },
+  {
+   "code": "CB066",
+   "num": "68",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2,
+   "lon": -104.7333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB067",
+   "num": "69",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2333,
+   "lon": -103.5167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "CB068",
+   "num": "70",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2333,
+   "lon": -104.0833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3200
+  },
+  {
+   "code": "CB069",
+   "num": "71",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2333,
+   "lon": -105.3,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB070",
+   "num": "72",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.25,
+   "lon": -104.5833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "CB071",
+   "num": "73",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.25,
+   "lon": -104.7333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB072",
+   "num": "74",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.25,
+   "lon": -105.1167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB073",
+   "num": "75",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2833,
+   "lon": -104.0833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB074",
+   "num": "76",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2667,
+   "lon": -104.1,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB075",
+   "num": "77",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2667,
+   "lon": -105.0833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB076",
+   "num": "78",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2833,
+   "lon": -104.7,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB077",
+   "num": "79",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.3,
+   "lon": -104.8667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB078",
+   "num": "80",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.2833,
+   "lon": -104.75,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1200
+  },
+  {
+   "code": "CB079",
+   "num": "81",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.3167,
+   "lon": -104.95,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB080",
+   "num": "82",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.3667,
+   "lon": -103.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "CB081",
+   "num": "83",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.3667,
+   "lon": -105.0833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3200
+  },
+  {
+   "code": "CB082",
+   "num": "84",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.3833,
+   "lon": -103.8167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB083",
+   "num": "85",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.3833,
+   "lon": -103.95,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2500
+  },
+  {
+   "code": "CB084",
+   "num": "86",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.4,
+   "lon": -104.0167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1200
+  },
+  {
+   "code": "CB085",
+   "num": "87",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.4667,
+   "lon": -104.1,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB086",
+   "num": "88",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.4833,
+   "lon": -104.0333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB087",
+   "num": "89",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5167,
+   "lon": -105.7833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB088",
+   "num": "90",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5333,
+   "lon": -106.0167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 600
+  },
+  {
+   "code": "CB089",
+   "num": "91",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.55,
+   "lon": -104.0833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "CB090",
+   "num": "92",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.55,
+   "lon": -104.5833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB091",
+   "num": "93",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.55,
+   "lon": -105.6167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB092",
+   "num": "94",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.55,
+   "lon": -105.7667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB093",
+   "num": "95",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.55,
+   "lon": -105.8333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB094",
+   "num": "96",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.55,
+   "lon": -106.9667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "73",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "CB095",
+   "num": "97",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5667,
+   "lon": -104.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "CB096",
+   "num": "98",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5667,
+   "lon": -104.9667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB097",
+   "num": "99",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5667,
+   "lon": -105.7833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1600
+  },
+  {
+   "code": "CB098",
+   "num": "100",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5833,
+   "lon": -104.4167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2600
+  },
+  {
+   "code": "CB099",
+   "num": "101",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.5833,
+   "lon": -104.9667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB100",
+   "num": "102",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6,
+   "lon": -105.4833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "CB101",
+   "num": "103",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6167,
+   "lon": -104.95,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "CB102",
+   "num": "104",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6167,
+   "lon": -105.7667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB103",
+   "num": "105",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6167,
+   "lon": -105.8,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB104",
+   "num": "106",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6333,
+   "lon": -105.3333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB105",
+   "num": "107",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6333,
+   "lon": -105.5333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB106",
+   "num": "108",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6333,
+   "lon": -105.65,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB107",
+   "num": "109",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6333,
+   "lon": -105.95,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB108",
+   "num": "110",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6333,
+   "lon": -106.0333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 600
+  },
+  {
+   "code": "CB109",
+   "num": "111",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.65,
+   "lon": -106.0,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB110",
+   "num": "112",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.65,
+   "lon": -106.0167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "CB111",
+   "num": "113",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6667,
+   "lon": -104.0833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4800
+  },
+  {
+   "code": "CB112",
+   "num": "114",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6833,
+   "lon": -104.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "CB113",
+   "num": "115",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6833,
+   "lon": -104.6167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB114",
+   "num": "116",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.6667,
+   "lon": -105.3,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "CB115",
+   "num": "117",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.7,
+   "lon": -104.8333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1500
+  },
+  {
+   "code": "CB116",
+   "num": "118",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.7,
+   "lon": -105.8667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB027",
+   "num": "118.1",
+   "name": "Unnamed Lake ( Jones Lake)",
+   "region": "Central Arctic",
+   "lat": 69.7,
+   "lon": -106.4167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CB117",
+   "num": "119",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.7167,
+   "lon": -104.1167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB118",
+   "num": "120",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.7167,
+   "lon": -105.45,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2100
+  },
+  {
+   "code": "CB119",
+   "num": "121",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.7167,
+   "lon": -105.7,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB120",
+   "num": "122",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.7167,
+   "lon": -105.7833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "CB121",
+   "num": "123",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.75,
+   "lon": -104.0,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6100
+  },
+  {
+   "code": "CB122",
+   "num": "124",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.75,
+   "lon": -104.3333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3500
+  },
+  {
+   "code": "CB123",
+   "num": "125",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8,
+   "lon": -104.2,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "CB124",
+   "num": "126",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8,
+   "lon": -104.9833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1200
+  },
+  {
+   "code": "CB125",
+   "num": "127",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8333,
+   "lon": -104.0,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 7700
+  },
+  {
+   "code": "CB126",
+   "num": "128",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8333,
+   "lon": -104.1167,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB127",
+   "num": "129",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8667,
+   "lon": -104.1,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "CB128",
+   "num": "130",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8667,
+   "lon": -104.25,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB129",
+   "num": "131",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8833,
+   "lon": -104.3333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "CB130",
+   "num": "132",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.8833,
+   "lon": -104.4333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB131",
+   "num": "133",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.9167,
+   "lon": -104.1333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB132",
+   "num": "134",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.9167,
+   "lon": -105.1,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "CB133",
+   "num": "135",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.9333,
+   "lon": -104.25,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1800
+  },
+  {
+   "code": "CB134",
+   "num": "136",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.95,
+   "lon": -104.0,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4800
+  },
+  {
+   "code": "CB135",
+   "num": "137",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.95,
+   "lon": -104.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4300
+  },
+  {
+   "code": "CB136",
+   "num": "138",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.95,
+   "lon": -104.3333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "CB137",
+   "num": "139",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.95,
+   "lon": -104.4833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "CB138",
+   "num": "140",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.9667,
+   "lon": -104.2,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "CB139",
+   "num": "141",
+   "name": "Unnamed Lake",
+   "region": "Central Arctic",
+   "lat": 69.9667,
+   "lon": -104.5667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2000
+  },
+  {
+   "code": "CB140",
+   "num": "142",
+   "name": "Unnamed River and Lake",
+   "region": "Central Arctic",
+   "lat": 69.5833,
+   "lon": -112.9667,
+   "species": "Arctic char (searun) and Lake trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "CB141",
+   "num": "143",
+   "name": "Unnamed River, Cape Adelaide Area, Nauyuak",
+   "region": "Central Arctic",
+   "lat": 69.2667,
+   "lon": -102.0,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CB142",
+   "num": "144",
+   "name": "Unnamed River Collinson Peninsula",
+   "region": "Central Arctic",
+   "lat": 69.9333,
+   "lon": -101.4167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "RP001",
+   "num": "1",
+   "name": "Alda Lake",
+   "region": "Keewatin",
+   "lat": 65.75,
+   "lon": -88.9333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "BL004",
+   "num": "3",
+   "name": "Baker Lake",
+   "region": "Keewatin",
+   "lat": 64.3167,
+   "lon": -96.05,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 22700
+  },
+  {
+   "code": "BL021",
+   "num": "4",
+   "name": "Baker Foreland",
+   "region": "Keewatin",
+   "lat": 62.9167,
+   "lon": -90.8,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RI032",
+   "num": "5",
+   "name": "Banks Lake",
+   "region": "Keewatin",
+   "lat": 63.1667,
+   "lon": -94.4167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "IL053",
+   "num": "6",
+   "name": "Baralzon Lake",
+   "region": "Keewatin",
+   "lat": 60.0,
+   "lon": -98.0,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2700
+  },
+  {
+   "code": "BE000",
+   "num": "7",
+   "name": "Belcher Islands Area",
+   "region": "Keewatin",
+   "lat": 56.25,
+   "lon": -78.75,
+   "species": "Arctic char (searun) Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 139
+  },
+  {
+   "code": "RP002",
+   "num": "8",
+   "name": "Bennett Bay, Wager Bay",
+   "region": "Keewatin",
+   "lat": 65.9167,
+   "lon": -89.6667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RI034",
+   "num": "10",
+   "name": "Blakely Lake",
+   "region": "Keewatin",
+   "lat": 63.3,
+   "lon": -94.9167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 400
+  },
+  {
+   "code": "IL054",
+   "num": "11",
+   "name": "Boland Lake",
+   "region": "Keewatin",
+   "lat": 61.6833,
+   "lon": -99.6333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4000
+  },
+  {
+   "code": "IL055",
+   "num": "12",
+   "name": "Bray Lake",
+   "region": "Keewatin",
+   "lat": 61.4833,
+   "lon": -98.0667,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "RP003",
+   "num": "13",
+   "name": "Brown River",
+   "region": "Keewatin",
+   "lat": 65.9167,
+   "lon": -90.9167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "CI001",
+   "num": "13.1",
+   "name": "Button Bay (Churchill Area)",
+   "region": "Keewatin",
+   "lat": 58.75,
+   "lon": -94.3833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "RI029",
+   "num": "14",
+   "name": "Carr Lake",
+   "region": "Keewatin",
+   "lat": 62.0833,
+   "lon": -95.75,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "IL006",
+   "num": "14.1",
+   "name": "Casimir Lake",
+   "region": "Keewatin",
+   "lat": 61.5,
+   "lon": -102.75,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 14500
+  },
+  {
+   "code": "IL056",
+   "num": "15",
+   "name": "Charlie Lake",
+   "region": "Keewatin",
+   "lat": 60.0,
+   "lon": -100.5833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1700
+  },
+  {
+   "code": "RI035",
+   "num": "16",
+   "name": "Chesterfield Inlet (Fish Bay)",
+   "region": "Keewatin",
+   "lat": 63.3167,
+   "lon": -90.75,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "CI002",
+   "num": "17",
+   "name": "Churchill River Area",
+   "region": "Keewatin",
+   "lat": 58.7833,
+   "lon": -94.2,
+   "species": "Arctic char (searun) Whitefish Cisco",
+   "mesh_mm": "139, 63",
+   "closed_season": "",
+   "quota_kg": 139
+  },
+  {
+   "code": "RR004",
+   "num": "18",
+   "name": "Christie Lake",
+   "region": "Keewatin",
+   "lat": 66.8167,
+   "lon": -87.1667,
+   "species": "Whitefish, Trout and Arctic char",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "CH003",
+   "num": "19",
+   "name": "Cleveland River",
+   "region": "Keewatin",
+   "lat": 65.2167,
+   "lon": -84.8,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "RI036",
+   "num": "20",
+   "name": "Copperneedle River",
+   "region": "Keewatin",
+   "lat": 61.8667,
+   "lon": -93.6167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "RI013",
+   "num": "21",
+   "name": "Corbett Inlet",
+   "region": "Keewatin",
+   "lat": 62.4667,
+   "lon": -92.3333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "IL057",
+   "num": "22",
+   "name": "Cullaton Lake",
+   "region": "Keewatin",
+   "lat": 61.3333,
+   "lon": -98.4333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "IL058",
+   "num": "23",
+   "name": "de Bartok Lake",
+   "region": "Keewatin",
+   "lat": 60.2333,
+   "lon": -99.0,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 8000
+  },
+  {
+   "code": "RI031",
+   "num": "24",
+   "name": "Diana Lake",
+   "region": "Keewatin",
+   "lat": 62.9667,
+   "lon": -92.75,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "IL046",
+   "num": "25",
+   "name": "Dubawnt Lake",
+   "region": "Keewatin",
+   "lat": 63.1333,
+   "lon": -101.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 214000
+  },
+  {
+   "code": "RI037",
+   "num": "26",
+   "name": "East Point",
+   "region": "Keewatin",
+   "lat": 63.7333,
+   "lon": -91.9333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "IL050",
+   "num": "26.1",
+   "name": "Ecklund Lake",
+   "region": "Keewatin",
+   "lat": 62.4667,
+   "lon": -102.9833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 20100
+  },
+  {
+   "code": "IL059",
+   "num": "27",
+   "name": "Elliot Lake",
+   "region": "Keewatin",
+   "lat": 61.0833,
+   "lon": -99.45,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9300
+  },
+  {
+   "code": "EP005",
+   "num": "28",
+   "name": "Eskimo Point Area",
+   "region": "Keewatin",
+   "lat": 61.1167,
+   "lon": -94.0667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "RI014",
+   "num": "29",
+   "name": "Ferguson River",
+   "region": "Keewatin",
+   "lat": 62.05,
+   "lon": -93.3333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 13600
+  },
+  {
+   "code": "FS057",
+   "num": "30",
+   "name": "Flett Lake",
+   "region": "Keewatin",
+   "lat": 60.4167,
+   "lon": -104.15,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 13000
+  },
+  {
+   "code": "NI002",
+   "num": "31",
+   "name": "Garry Lake",
+   "region": "Keewatin",
+   "lat": 66.0,
+   "lon": -100.0,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 7600
+  },
+  {
+   "code": "CH004",
+   "num": "33",
+   "name": "Gordon River",
+   "region": "Keewatin",
+   "lat": 64.5167,
+   "lon": -87.8167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "RP006",
+   "num": "34",
+   "name": "Gore Bay",
+   "region": "Keewatin",
+   "lat": 66.3167,
+   "lon": -84.4,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3600
+  },
+  {
+   "code": "IL060",
+   "num": "35",
+   "name": "Grant Lake",
+   "region": "Keewatin",
+   "lat": 63.6333,
+   "lon": -100.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2600
+  },
+  {
+   "code": "RI018",
+   "num": "36",
+   "name": "Hanway River",
+   "region": "Keewatin",
+   "lat": 63.5333,
+   "lon": -92.3833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RP007",
+   "num": "37",
+   "name": "Haviland Bay Area",
+   "region": "Keewatin",
+   "lat": 66.5167,
+   "lon": -85.4167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "IL061",
+   "num": "38",
+   "name": "Jenne Lake",
+   "region": "Keewatin",
+   "lat": 60.5167,
+   "lon": -103.6,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "RI020",
+   "num": "39",
+   "name": "Josephine River",
+   "region": "Keewatin",
+   "lat": 63.0333,
+   "lon": -90.6833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "RP008",
+   "num": "40",
+   "name": "Kamarvik Creek",
+   "region": "Keewatin",
+   "lat": 64.75,
+   "lon": -87.4833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RI038",
+   "num": "41",
+   "name": "Kaminak Lake",
+   "region": "Keewatin",
+   "lat": 62.1667,
+   "lon": -95.0,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 22700
+  },
+  {
+   "code": "RI039",
+   "num": "42",
+   "name": "Kaminuriak Lake",
+   "region": "Keewatin",
+   "lat": 62.9167,
+   "lon": -95.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 45500
+  },
+  {
+   "code": "RI040",
+   "num": "43",
+   "name": "Machum Lake",
+   "region": "Keewatin",
+   "lat": 63.25,
+   "lon": -92.5833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 800
+  },
+  {
+   "code": "RI041",
+   "num": "44",
+   "name": "MacQuoid Lake",
+   "region": "Keewatin",
+   "lat": 63.4167,
+   "lon": -94.6667,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "RI056",
+   "num": "45",
+   "name": "Maguse River",
+   "region": "Keewatin",
+   "lat": 61.2833,
+   "lon": -94.05,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "IL062",
+   "num": "46",
+   "name": "Mallery Lake",
+   "region": "Keewatin",
+   "lat": 63.9167,
+   "lon": -98.4167,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 16200
+  },
+  {
+   "code": "IL063",
+   "num": "47",
+   "name": "McAleese Lake",
+   "region": "Keewatin",
+   "lat": 60.3167,
+   "lon": -98.6333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3800
+  },
+  {
+   "code": "RI042",
+   "num": "48",
+   "name": "Merles Harbour",
+   "region": "Keewatin",
+   "lat": 63.7,
+   "lon": -91.4,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RI043",
+   "num": "49",
+   "name": "Mistake Bay",
+   "region": "Keewatin",
+   "lat": 62.1667,
+   "lon": -92.95,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "IL017",
+   "num": "50",
+   "name": "North Henik Lake",
+   "region": "Keewatin",
+   "lat": 61.75,
+   "lon": -97.6667,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 14000
+  },
+  {
+   "code": "RP009",
+   "num": "51",
+   "name": "North Pole River",
+   "region": "Keewatin",
+   "lat": 66.5333,
+   "lon": -86.75,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RP010",
+   "num": "52",
+   "name": "North Pole Lake",
+   "region": "Keewatin",
+   "lat": 66.6167,
+   "lon": -86.8833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "IL033",
+   "num": "53",
+   "name": "Nueltin Lake",
+   "region": "Keewatin",
+   "lat": 60.5,
+   "lon": -99.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 75800
+  },
+  {
+   "code": "RI044",
+   "num": "54",
+   "name": "O'Neil Lake",
+   "region": "Keewatin",
+   "lat": 62.45,
+   "lon": -95.2833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "RI045",
+   "num": "55",
+   "name": "Parker Lake A",
+   "region": "Keewatin",
+   "lat": 63.5,
+   "lon": -95.25,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1900
+  },
+  {
+   "code": "RI046",
+   "num": "56",
+   "name": "Parker Lake B",
+   "region": "Keewatin",
+   "lat": 63.2833,
+   "lon": -95.25,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1500
+  },
+  {
+   "code": "RI006",
+   "num": "57",
+   "name": "Peter Lake",
+   "region": "Keewatin",
+   "lat": 63.1333,
+   "lon": -92.8,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 7600
+  },
+  {
+   "code": "RP011",
+   "num": "58",
+   "name": "Piksimanik River (Douglas Harbour)",
+   "region": "Keewatin",
+   "lat": 65.6333,
+   "lon": -88.4,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RI047",
+   "num": "59",
+   "name": "Pistol Bay",
+   "region": "Keewatin",
+   "lat": 62.4667,
+   "lon": -92.7333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "BL005",
+   "num": "60",
+   "name": "Pitz Lake",
+   "region": "Keewatin",
+   "lat": 64.0,
+   "lon": -96.75,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "BL006",
+   "num": "61",
+   "name": "Princess Mary Lake",
+   "region": "Keewatin",
+   "lat": 64.0,
+   "lon": -97.5833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3800
+  },
+  {
+   "code": "RI055",
+   "num": "62",
+   "name": "Quartzite Lake",
+   "region": "Keewatin",
+   "lat": 62.4167,
+   "lon": -94.5833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "BL002",
+   "num": "63",
+   "name": "Ranger Seal Bay",
+   "region": "Keewatin",
+   "lat": 63.75,
+   "lon": -91.7,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "RI009",
+   "num": "64",
+   "name": "Rankin Inlet Area",
+   "region": "Keewatin",
+   "lat": 62.75,
+   "lon": -92.0833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "RI017",
+   "num": "65",
+   "name": "Robinhood Bay",
+   "region": "Keewatin",
+   "lat": 63.75,
+   "lon": -92.0333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "RI010",
+   "num": "66",
+   "name": "Sandy Point",
+   "region": "Keewatin",
+   "lat": 61.7333,
+   "lon": -93.25,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "RI049",
+   "num": "67",
+   "name": "Savage Lake",
+   "region": "Keewatin",
+   "lat": 62.4,
+   "lon": -95.3333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 300
+  },
+  {
+   "code": "BL007",
+   "num": "68",
+   "name": "Schultz Lake",
+   "region": "Keewatin",
+   "lat": 64.75,
+   "lon": -97.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3000
+  },
+  {
+   "code": "RP012",
+   "num": "69",
+   "name": "Snowbank River",
+   "region": "Keewatin",
+   "lat": 65.8833,
+   "lon": -86.3667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "IL010",
+   "num": "70",
+   "name": "South Henik Lake",
+   "region": "Keewatin",
+   "lat": 61.5,
+   "lon": -97.5,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 28800
+  },
+  {
+   "code": "RI050",
+   "num": "71",
+   "name": "Steep Bank Bay",
+   "region": "Keewatin",
+   "lat": 63.6,
+   "lon": -91.6167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "RI015",
+   "num": "72",
+   "name": "Stoney Point Area",
+   "region": "Keewatin",
+   "lat": 63.85,
+   "lon": -92.8,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "IL064",
+   "num": "73",
+   "name": "Tebesjuak Lake",
+   "region": "Keewatin",
+   "lat": 63.6667,
+   "lon": -99.0,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 37900
+  },
+  {
+   "code": "BL008",
+   "num": "74",
+   "name": "Tehek Lake",
+   "region": "Keewatin",
+   "lat": 64.9167,
+   "lon": -95.6333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3800
+  },
+  {
+   "code": "CH005",
+   "num": "75",
+   "name": "Thomsen River (Duke Of York Bay)",
+   "region": "Keewatin",
+   "lat": 65.5167,
+   "lon": -85.25,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4200
+  },
+  {
+   "code": "RI016",
+   "num": "76",
+   "name": "Wallace River",
+   "region": "Keewatin",
+   "lat": 61.6167,
+   "lon": -93.6833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "BL009",
+   "num": "78",
+   "name": "Whitehills Lake",
+   "region": "Keewatin",
+   "lat": 64.5833,
+   "lon": -96.0,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "RI051",
+   "num": "79",
+   "name": "Wilson Bay",
+   "region": "Keewatin",
+   "lat": 62.3,
+   "lon": -92.8833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 10000
+  },
+  {
+   "code": "IL065",
+   "num": "80",
+   "name": "Windy Lake",
+   "region": "Keewatin",
+   "lat": 60.3333,
+   "lon": -100.0333,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 18300
+  },
+  {
+   "code": "EP006",
+   "num": "81",
+   "name": "Unnamed River",
+   "region": "Keewatin",
+   "lat": 61.55,
+   "lon": -93.8333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "EP007",
+   "num": "82",
+   "name": "Unnamed River",
+   "region": "Keewatin",
+   "lat": 61.95,
+   "lon": -93.3667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RI52",
+   "num": "83",
+   "name": "Unnamed River",
+   "region": "Keewatin",
+   "lat": 63.5333,
+   "lon": -92.5833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "RI053",
+   "num": "84",
+   "name": "Unnamed River",
+   "region": "Keewatin",
+   "lat": 63.5333,
+   "lon": -92.8333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "RP013",
+   "num": "85",
+   "name": "Unnamed River (Wager Bay)",
+   "region": "Keewatin",
+   "lat": 65.25,
+   "lon": -87.6833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "RP014",
+   "num": "86",
+   "name": "Unnamed Lake (Repulse Bay Area)",
+   "region": "Keewatin",
+   "lat": 66.7167,
+   "lon": -87.05,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "RP015",
+   "num": "87",
+   "name": "Unnamed Lake (Repulse Bay Area)",
+   "region": "Keewatin",
+   "lat": 66.85,
+   "lon": -87.2833,
+   "species": "Whitefish and Trout",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "RI033",
+   "num": "88",
+   "name": "Unnamed River (Big River, Barbour Bay)",
+   "region": "Keewatin",
+   "lat": 63.5333,
+   "lon": -92.45,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "PI004",
+   "num": "1",
+   "name": "Adams Island Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 71.4,
+   "lon": -73.2167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "FB010",
+   "num": "2",
+   "name": "Amadjuak Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 65.0,
+   "lon": -71.0,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "CY002",
+   "num": "4",
+   "name": "Ayr Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 70.4,
+   "lon": -70.25,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 6800
+  },
+  {
+   "code": "FB022",
+   "num": "5",
+   "name": "Blandford Bay River",
+   "region": "Baffin / High Arctic",
+   "lat": 63.5833,
+   "lon": -71.1833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "PI013",
+   "num": "7",
+   "name": "Cape Adair Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 71.5,
+   "lon": -71.9167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "PG016",
+   "num": "8",
+   "name": "Circle Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 66.5333,
+   "lon": -64.1667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3400
+  },
+  {
+   "code": "CY003",
+   "num": "9",
+   "name": "Clyde Inlet",
+   "region": "Baffin / High Arctic",
+   "lat": 69.8333,
+   "lon": -70.5,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "IG008",
+   "num": "10",
+   "name": "Cockburn River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.4333,
+   "lon": -78.6833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 5000
+  },
+  {
+   "code": "PI016",
+   "num": "11",
+   "name": "Coutts Inlet Area",
+   "region": "Baffin / High Arctic",
+   "lat": 71.7167,
+   "lon": -76.0333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "PI017",
+   "num": "13",
+   "name": "Duart Lake and River Dexterity Fjord",
+   "region": "Baffin / High Arctic",
+   "lat": 71.3333,
+   "lon": -72.7833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "IG010",
+   "num": "14",
+   "name": "Eqe Bay Area",
+   "region": "Baffin / High Arctic",
+   "lat": 69.6667,
+   "lon": -76.4167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "IG011",
+   "num": "15",
+   "name": "Erichsen Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 70.6667,
+   "lon": -80.6833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "PI018",
+   "num": "16",
+   "name": "Feachem Bay Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 71.8833,
+   "lon": -74.3333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "IG012",
+   "num": "18",
+   "name": "Gifford River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.3167,
+   "lon": -83.05,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3600
+  },
+  {
+   "code": "IG001",
+   "num": "19",
+   "name": "Hall Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 68.6833,
+   "lon": -82.2833,
+   "species": "Arctic char (searun) . and . [Revoked, SOR/ - , s. ]",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 11400
+  },
+  {
+   "code": "PG003",
+   "num": "21.1",
+   "name": "Ijaruvung Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 66.7167,
+   "lon": -67.7667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2000
+  },
+  {
+   "code": "PG001",
+   "num": "21.2",
+   "name": "Ikaluit Lake (Robert Peel Inlet)",
+   "region": "Baffin / High Arctic",
+   "lat": 65.0333,
+   "lon": -67.1167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "PI019",
+   "num": "21.3",
+   "name": "Ikaluit River (Tay Sound)",
+   "region": "Baffin / High Arctic",
+   "lat": 71.9667,
+   "lon": -79.25,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "PG044",
+   "num": "21.4",
+   "name": "Ikalukjuak Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 66.4167,
+   "lon": -66.4833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "AB013",
+   "num": "21.5",
+   "name": "Ikikeesarjuk Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 71.2,
+   "lon": -87.3667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "IG009",
+   "num": "21.6",
+   "name": "Ikpik River and Lake Gillian",
+   "region": "Baffin / High Arctic",
+   "lat": 69.5,
+   "lon": -75.5,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3200
+  },
+  {
+   "code": "IG022",
+   "num": "21.7",
+   "name": "Ikpikiturjuaq Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 70.35,
+   "lon": -78.4,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1100
+  },
+  {
+   "code": "PG027",
+   "num": "21.8",
+   "name": "Iqalujjuaq Fjord",
+   "region": "Baffin / High Arctic",
+   "lat": 65.7167,
+   "lon": -64.85,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "PG018",
+   "num": "22",
+   "name": "Irvine Inlet McKeand River Area",
+   "region": "Baffin / High Arctic",
+   "lat": 65.5,
+   "lon": -68.0,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "IG013",
+   "num": "23",
+   "name": "Isortog River Arctic char (searun) 139 April 1 to March 31 5,000",
+   "region": "Baffin / High Arctic",
+   "lat": 70.0,
+   "lon": -76.9833,
+   "species": "\u2014",
+   "mesh_mm": "",
+   "closed_season": "",
+   "quota_kg": null
+  },
+  {
+   "code": "CD030",
+   "num": "23.1",
+   "name": "Kangisuajuq Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 64.6667,
+   "lon": -73.35,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2700
+  },
+  {
+   "code": "PG014",
+   "num": "24",
+   "name": "Kingnait Fjord",
+   "region": "Baffin / High Arctic",
+   "lat": 66.25,
+   "lon": -64.3667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "IG014",
+   "num": "26",
+   "name": "Kukaluk River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.2167,
+   "lon": -81.95,
+   "species": "Arctic char (searun or landlocked)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3600
+  },
+  {
+   "code": "CY005",
+   "num": "26.1",
+   "name": "Kuutannak River",
+   "region": "Baffin / High Arctic",
+   "lat": 69.9167,
+   "lon": -67.2167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "PI020",
+   "num": "27",
+   "name": "Lethbridge Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 71.0333,
+   "lon": -73.9167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "AB005",
+   "num": "27.1",
+   "name": "Magda River",
+   "region": "Baffin / High Arctic",
+   "lat": 71.65,
+   "lon": -84.6167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2000
+  },
+  {
+   "code": "IG015",
+   "num": "29",
+   "name": "Neergaard Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 70.4,
+   "lon": -79.5833,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "FB023",
+   "num": "30",
+   "name": "Newton Fjord Area",
+   "region": "Baffin / High Arctic",
+   "lat": 63.1167,
+   "lon": -66.1167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "FB017",
+   "num": "31",
+   "name": "Nettilling Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 66.5,
+   "lon": -70.9167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 22700
+  },
+  {
+   "code": "CY001",
+   "num": "32",
+   "name": "Nudlung Fjord",
+   "region": "Baffin / High Arctic",
+   "lat": 68.35,
+   "lon": -67.45,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "PG021",
+   "num": "33",
+   "name": "Okalik Bay",
+   "region": "Baffin / High Arctic",
+   "lat": 64.0167,
+   "lon": -65.1833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "PG002",
+   "num": "33.1",
+   "name": "Opingivik Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 65.2333,
+   "lon": -67.3667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1000
+  },
+  {
+   "code": "BI099",
+   "num": "35",
+   "name": "Padle Fjord Area",
+   "region": "Baffin / High Arctic",
+   "lat": 66.7833,
+   "lon": -63.7833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3600
+  },
+  {
+   "code": "PG024",
+   "num": "36",
+   "name": "Padloping Island Area",
+   "region": "Baffin / High Arctic",
+   "lat": 67.05,
+   "lon": -62.75,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "PI021",
+   "num": "37",
+   "name": "Paquet Bay River and Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 71.6333,
+   "lon": -77.3333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "PI022",
+   "num": "38",
+   "name": "Phillips Creek",
+   "region": "Baffin / High Arctic",
+   "lat": 71.8833,
+   "lon": -80.9667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1800
+  },
+  {
+   "code": "IG016",
+   "num": "39",
+   "name": "Piling Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 69.0,
+   "lon": -75.0,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1800
+  },
+  {
+   "code": "PT001",
+   "num": "40",
+   "name": "Port Burwell Area",
+   "region": "Baffin / High Arctic",
+   "lat": 60.4167,
+   "lon": -64.8333,
+   "species": "Cod",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 45500
+  },
+  {
+   "code": "FB002",
+   "num": "41",
+   "name": "Qualluatik Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 65.75,
+   "lon": -65.1167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 700
+  },
+  {
+   "code": "IG017",
+   "num": "42",
+   "name": "Ravn River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.4667,
+   "lon": -79.5,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 5000
+  },
+  {
+   "code": "IG018",
+   "num": "43",
+   "name": "Rowley River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.25,
+   "lon": -77.7833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "CY004",
+   "num": "44",
+   "name": "Sam Ford Fjord Area",
+   "region": "Baffin / High Arctic",
+   "lat": 70.4167,
+   "lon": -71.6667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 3600
+  },
+  {
+   "code": "IG023",
+   "num": "44.1",
+   "name": "Sapugaarjuk River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.1833,
+   "lon": -80.6667,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "IG019",
+   "num": "45",
+   "name": "Saputing River and Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 70.8,
+   "lon": -84.9833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 9100
+  },
+  {
+   "code": "PG017",
+   "num": "45.1",
+   "name": "Tarrionituk Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 66.3333,
+   "lon": -68.0,
+   "species": "Arctic char (searun or landlocked)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 4500
+  },
+  {
+   "code": "IG020",
+   "num": "46",
+   "name": "Tarsiujuak Arm River and Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 70.5833,
+   "lon": -79.05,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1800
+  },
+  {
+   "code": "PG025",
+   "num": "47",
+   "name": "Tasialojuak Lake Arctic char 63 April 1 to March 31 4,500",
+   "region": "Baffin / High Arctic",
+   "lat": 66.6667,
+   "lon": -68.7667,
+   "species": "\u2014",
+   "mesh_mm": "",
+   "closed_season": "",
+   "quota_kg": null
+  },
+  {
+   "code": "CD017",
+   "num": "47.1",
+   "name": "Tinitonito Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 64.6667,
+   "lon": -73.9667,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 5500
+  },
+  {
+   "code": "PI006",
+   "num": "48",
+   "name": "Tugaat River and Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 72.0667,
+   "lon": -80.35,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "PG026",
+   "num": "49",
+   "name": "Tundra Lake",
+   "region": "Baffin / High Arctic",
+   "lat": 66.6,
+   "lon": -64.1333,
+   "species": "Arctic char (landlocked)",
+   "mesh_mm": "63",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "IG021",
+   "num": "50",
+   "name": "Whyte Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 70.1333,
+   "lon": -84.7833,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "FB024",
+   "num": "51",
+   "name": "Unnamed River",
+   "region": "Baffin / High Arctic",
+   "lat": 63.4333,
+   "lon": -71.5333,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  },
+  {
+   "code": "PG028",
+   "num": "53",
+   "name": "Unnamed River (NE of Kekertelung Island)",
+   "region": "Baffin / High Arctic",
+   "lat": 66.4167,
+   "lon": -66.5,
+   "species": "Arctic char (searun) . to . [Revoked, SOR/ - , s. ]",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 2300
+  },
+  {
+   "code": "PI050",
+   "num": "59",
+   "name": "Unnamed River Dexterity Ford",
+   "region": "Baffin / High Arctic",
+   "lat": 72.2,
+   "lon": -73.05,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 1400
+  },
+  {
+   "code": "PI010",
+   "num": "60",
+   "name": "Unnamed River and Lake Kentra Bay",
+   "region": "Baffin / High Arctic",
+   "lat": 71.3167,
+   "lon": -74.3167,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 500
+  },
+  {
+   "code": "PI051",
+   "num": "61",
+   "name": "Unnamed Lake and River",
+   "region": "Baffin / High Arctic",
+   "lat": 71.35,
+   "lon": -73.7,
+   "species": "Arctic char (searun)",
+   "mesh_mm": "139",
+   "closed_season": "April 1 to March 31",
+   "quota_kg": 900
+  }
+ ],
+ "communities": [
+  {
+   "name": "Arviat",
+   "dir": "04",
+   "lat": 61.11667,
+   "lon": -94.06667,
+   "location_raw": "61\u00b007' N, 94\u00b004' W",
+   "pop2016": "2657",
+   "pop2021": "2864",
+   "marine_chart": "5641 (Issued: 01-Dec-2000)",
+   "navigable_season": "Mid Aug to Mid Oct",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "60",
+   "tides": {
+    "Higher High (Large Tide)": "4.2",
+    "Higher High (Mean Tide)": "3.4",
+    "Mean Tide": "3.4",
+    "Lower Low (Mean Tide)": "0.8",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Sand, Boulders",
+    "Shelter": "Poor",
+    "Exposure": "Exposed"
+   },
+   "description": "Arviat is located on the western shores of the Hudson Bay, 200 km north of Churchill, Manitoba. Its name comes from the word \u2018arviq\u2019, meaning \u2018bowhead whale\u2019 in Inuktitut, because the nearby coastal landscape resembles a whale. One of the more accessible communities, it is situated within 'polar bear alley' where hundreds of polar bears travel north along the coast in search of sea ice to resume seal hunting in the fall. Despite being the second largest community in the Kivalliq region, Arviat remains a traditional Inuit community with many residents relying on subsistence harvesting and a strong arts and crafts industry for their livelihoods mixed with wage-based activities in public administration.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 5 3.0 days 4 3.3 days 2021 08-Jul-2021 11-Nov-2021\nTanker 2 4.5 days 2 4.5 days 2020 14-Jul-2020 07-Nov-2020\nCCG Ice Breaker - - - - 2019 11-Jul-2019 02-Nov-2019\nCruise/Research - - - - 2018 19-Jul-2018 20-Oct-2018\nPassenger - - - - 2017 13-Jul-2017 31-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 7 vessels 6 vessels",
+   "infrastructure": [
+    {
+     "page": "05",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Miscellaneous - Pushout"
+     ],
+     "coords": [
+      [
+       61.10778,
+       -94.04611
+      ],
+      [
+       61.11,
+       -94.05972
+      ]
+     ],
+     "details": {
+      "Dimensions": "135 m x 12 m",
+      "Approx. Area": "40 m x 120 m",
+      "Topside Equipment": "Fixed Dock, Power Poles"
+     }
+    },
+    {
+     "page": "06",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Fixed Dock",
+      "Miscellaneous - Manifold",
+      "Miscellaneous - Floating Dock",
+      "Miscellaneous - Bollards"
+     ],
+     "coords": [
+      [
+       61.11,
+       -94.05972
+      ],
+      [
+       61.11,
+       -94.05972
+      ],
+      [
+       61.14722,
+       -94.11583
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 35 m x 7.5 m x 4.1",
+      "Dimensions": "35 m x 7.5 m x 4.1",
+      "Construction Date": "1998, Crane 2009",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "1 Mt Crane, Cleats"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Baker Lake",
+   "dir": "07",
+   "lat": 64.31667,
+   "lon": -96.03333,
+   "location_raw": "64\u00b019' N, 96\u00b002' W",
+   "pop2016": "2069",
+   "pop2021": "2061",
+   "marine_chart": "5626 (Issued: 19-Jul-2019)",
+   "navigable_season": "Mid Jul to Mid Oct",
+   "coast_guard": null,
+   "boats": "200",
+   "tides": {
+    "Higher High (Large Tide)": "1.3",
+    "Higher High (Mean Tide)": "0.5",
+    "Mean Tide": "0.5",
+    "Lower Low (Mean Tide)": "-0.1",
+    "Lower Low (Large Tide)": "-0.4"
+   },
+   "anchorage": {
+    "Bottom": "Soft Clay Good",
+    "Shelter": "Poor",
+    "Exposure": "NE-SW"
+   },
+   "description": "Baker Lake is located at the mouth of the Thelon River on the northwestern shore of Baker Lake. Known as Qamani'tuaq in Inuktitut, meaning \u2018where the river widens\u2019, Baker Lake is the only inland community in Nunavut, with annual resupply by ships accessing the lake through Chesterfield Inlet. Although very traditional and still reliant on subsistence harvesting activities such as hunting, fishing, and gathering, many residents of Baker Lake are now also employed by Agnico Eagle\u2019s Meadowbank Gold Mine, located about 80 km north and connected by an all-weather access road. The mine depends on annual resupply by sealift from Hudson Bay to Baker Lake for bulk supplies and heavy equipment.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 4 3.3 days 2 2.0 days 2021 21-Jul-2021 26-Oct-2021\nTanker 14 7.6 days 14 6.2 days 2020 19-Jul-2020 17-Oct-2020\nCCG Ice Breaker - - - - 2019 18-Jul-2019 15-Oct-2019\nCruise/Research 1 1.0 days - - 2018 16-Jul-2018 11-Oct-2018\nPassenger - - - - 2017 13-Jul-2017 15-Oct-2017\nAdventurer - - - -\nTug 27 4.5 days 33 3.2 days\nTotal 46 vessels 49 vessels",
+   "infrastructure": [
+    {
+     "page": "08",
+     "title": "Sealift - Current Laydown",
+     "site_types": [
+      "Sealift - Current Laydown",
+      "Future Sealift - Laydown and Ramp",
+      "Sealift - General",
+      "Sealift - Ramp"
+     ],
+     "coords": [
+      [
+       64.31472,
+       -96.00972
+      ],
+      [
+       64.30944,
+       -95.97333
+      ]
+     ],
+     "details": {
+      "Approx. Area": "80 m x 50 m"
+     }
+    },
+    {
+     "page": "09",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock",
+      "Sealift - Pushout",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       64.31528,
+       -96.01694
+      ],
+      [
+       64.3175,
+       -96.02917
+      ],
+      [
+       64.31444,
+       -96.01028
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "10",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold",
+      "Miscellaneous - Bollards"
+     ],
+     "coords": [
+      [
+       64.31222,
+       -95.99583
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "In community"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Cambridge Bay",
+   "dir": "11",
+   "lat": 69.05,
+   "lon": -105.11667,
+   "location_raw": "69\u00b003' N, 105\u00b007' W",
+   "pop2016": "1766",
+   "pop2021": "1760",
+   "marine_chart": "7750 (Issued: 6-May-2022)",
+   "navigable_season": "Late Jul to Late Sep",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "30",
+   "tides": {
+    "Higher High (Mean Tide)": "0.7",
+    "Mean Tide": "0.7",
+    "Lower Low (Mean Tide)": "0.3",
+    "Lower Low (Large Tide)": "0.2"
+   },
+   "anchorage": {
+    "Bottom": "Grey Mud",
+    "Shelter": "Fair",
+    "Exposure": "NW"
+   },
+   "description": "Cambridge Bay is located on the southeastern coast of Victoria Island along the Northwest Passage. It is also known as \u2018Iqaluktuuttiaq\u2019 in Inuinnaqtun meaning \u2018good fishing place\u2019 after the nearby lakes and rivers known for outstanding fishing. Cambridge Bay is the largest community in the region, serves as the transportation hub for the Kitikmeot, and is an important stop for cruises and pleasure craft crossing the Northwest Passage. Although the economy is largely based on government services, tourism, research, and resource extraction, residents still rely on subsistence harvesting activities such as hunting, fishing, and gathering.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 8 2.0 days 3 3.3 days 2021 05-Aug-2021 25-Sep-2021\nTanker 3 2.7 days 1 6.0 days 2020 25-Aug-2020 17-Sep-2020\nCCG Ice Breaker 14 3.4 days 4 2.3 days 2019 03-Aug-2019 06-Oct-2019\nCruise/Research 4 7.3 days 4 1.3 days 2018 31-Jul-2019 04-Oct-2019\nPassenger 7 1.3 days - - 2017 01-Aug-2017 30-Sep-2017\nAdventurer 7 3.7 days 2 3.5 days\nTug 8 2.0 days 3 8.0 days\nTotal 51 vessels 17 vessels",
+   "infrastructure": [
+    {
+     "page": "12",
+     "title": "Sealift - Current Laydown",
+     "site_types": [
+      "Sealift - Current Laydown",
+      "Sealift - Current Ramp/Boat Launch",
+      "Future Sealift - Laydown and Ramp",
+      "Sealift - General"
+     ],
+     "coords": [],
+     "details": {}
+    },
+    {
+     "page": "13",
+     "title": "Miscellaneous - Floating Dock",
+     "site_types": [
+      "Miscellaneous - Floating Dock",
+      "Miscellaneous - Bollards",
+      "Old Sealift - Laydown"
+     ],
+     "coords": [
+      [
+       69.11722,
+       -105.03944
+      ],
+      [
+       69.11361,
+       -105.05944
+      ],
+      [
+       69.11444,
+       -105.05861
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Approx. Area": "50 m x 30 m",
+      "Construction Date": "2010",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "14",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       69.10278,
+       -105.09222
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "2,000 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Chesterfield Inlet",
+   "dir": "15",
+   "lat": 63.33333,
+   "lon": -90.7,
+   "location_raw": "63\u00b020' N, 90\u00b042' W",
+   "pop2016": "437",
+   "pop2021": "397",
+   "marine_chart": "5620 (Issued: 9-Mar-2018)",
+   "navigable_season": "Mid Jul to Mid Oct",
+   "coast_guard": null,
+   "boats": "47",
+   "tides": {
+    "Higher High (Large Tide)": "4.8",
+    "Lower Low (Mean Tide)": "0.9",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Mud, Sand",
+    "Shelter": "Poor",
+    "Exposure": "Exposed"
+   },
+   "description": "Chesterfield Inlet is also known as Igluligaarjuk in Inuktitut meaning \"place with a few Thule houses\". It is located on the western shore of Hudson Bay at the mouth of Chesterfield Inlet and is one of the smallest communities in Nunavut. The community\u2019s economy is characterized by a mix of waged based and traditional subsistence activities such as hunting, fishing and gathering. There is a commercial Arctic char fishery administered by the Aqigiq Hunters and Trappers Organization that supplies fish to Rankin Inlet for processing.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 6 1.5 days 6 1.7 days 2021 30-Jun-2021 25-Oct-2021\nTanker 5 5.0 days 2 2.0 days 2020 09-Jul-2019 24-Oct-2019\nCCG Ice Breaker - - - - 2019 17-Jul-2019 23-Oct-2019\nCruise/Research - - - - 2018 15-Jul-2018 03-Oct-2018\nPassenger - - - - 2017 16-Jul-2019 02-Nov-2017\nAdventurer - - - -\nTug - - - -\nTotal 11 vessels 8 vessels",
+   "infrastructure": [
+    {
+     "page": "16",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Miscellaneous - Fixed Dock",
+      "Sealift - General"
+     ],
+     "coords": [
+      [
+       63.33972,
+       -90.69444
+      ],
+      [
+       63.33639,
+       -90.68806
+      ]
+     ],
+     "details": {
+      "Dimensions": "25 m x 3 m x 4.1 m",
+      "Approx. Area": "50 m x 60 m",
+      "Construction Date": "1995",
+      "Topside Equipment": "Cleats, Light Posts, Floating Dock, Cobble Ramp ."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Clyde River",
+   "dir": "18",
+   "lat": 70.45,
+   "lon": -68.58333,
+   "location_raw": "70\u00b027' N, 68\u00b035' W",
+   "pop2016": "1053",
+   "pop2021": "1181",
+   "marine_chart": "7565 (Issued: 3-Jun-2022)",
+   "navigable_season": "Late Jul to Late Sep",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "65",
+   "tides": {
+    "Higher High (Large Tide)": "1.4",
+    "Higher High (Mean Tide)": "1.2",
+    "Mean Tide": "1.2",
+    "Lower Low (Mean Tide)": "0.3",
+    "Lower Low (Large Tide)": "0.2"
+   },
+   "anchorage": {
+    "Bottom": "Sand, Mud, Gravel",
+    "Shelter": "Fair",
+    "Exposure": "S"
+   },
+   "description": "Clyde River, also known as Kangirqtugaapik which means \u201ca nice little inlet\u201d in Inuktitut, is located on the shore of Patricia Bay, on the east coast of northern Baffin Island. It lies at the foot of the Baffin Mountains, which form part of the Arctic Cordillera mountain range. Known as the \u201cGateway to the Fjords\u201d, Clyde River is located on a flood plain, surrounded by fjords that stretch into the Barnes Ice Cap. The economy is characterized by traditional subsistence activities such as hunting, fishing, trapping, and gathering, mixed with wage-based activities. Many residents rely heavily on fish, seal and whale hunting, both for subsistence and as a cultural activity, including customary resource sharing practices.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 3 2.7 days 2 2.5 days 2021 19-Aug-2021 28-Sep-2021\nTanker 1 3.0 days 1 3.0 days 2020 23-Jul-2020 04-Sep-2020\nCCG Ice Breaker 2 6.5 days 1 2.0 days 2019 21-Jul-2019 15-Oct-2019\nCruise/Research - - - - 2018 12-Aug-2018 11-Oct-2018\nPassenger 1 1.0 days 1 1.0 days 2017 09-Aug-2017 28-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 7 vessels 5 vessels",
+   "infrastructure": [
+    {
+     "page": "19",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Sealift - Breakwater"
+     ],
+     "coords": [
+      [
+       70.46833,
+       -68.59667
+      ],
+      [
+       70.46778,
+       -68.59361
+      ]
+     ],
+     "details": {
+      "Dimensions": "12m x 45m",
+      "Approx. Area": "70 m x 80 m",
+      "Topside Equipment": "Sealift Ramp"
+     }
+    },
+    {
+     "page": "20",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - Old",
+      "Small Craft Harbour - New",
+      "Miscellaneous - Floating Dock",
+      "Miscellaneous - Bollards"
+     ],
+     "coords": [
+      [
+       70.46889,
+       -68.5925
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "21",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       70.46778,
+       -68.60083
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "800 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Coral Harbour",
+   "dir": "22",
+   "lat": 64.13333,
+   "lon": -83.16667,
+   "location_raw": "64\u00b008' N, 83\u00b010' W",
+   "pop2016": "891",
+   "pop2021": "1035",
+   "marine_chart": "5410 (Issued: 7-Jun-2019)",
+   "navigable_season": "Mid Jul to Late Oct",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "31",
+   "tides": {
+    "Higher High (Large Tide)": "3.5",
+    "Higher High (Mean Tide)": "2.9",
+    "Mean Tide": "2.9",
+    "Lower Low (Mean Tide)": "0.6",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Gravel, Boulders",
+    "Shelter": "Poor",
+    "Exposure": "SE"
+   },
+   "description": "Coral Harbour, located on Southampton Island in Hudson Bay, has its English name derived from the fossilized coral that can be found around the waters of the community. It is also known as Salliq, which is sometimes used to refer to all of Southampton Island, or the plural Salliit, meaning large flat island(s) in front of the mainland in Inuktitut. Traditional subsistence activities such as hunting, fishing, and trapping remain important to the local economy and culture. The economy does not include decentralized government offices but rather seasonal employment opportunities in the commercial caribou harvest, construction, and local tourism.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 4 2.0 days 8 2.0 days 2021 28-Jul-2021 31-Oct-2021\nTanker 1 5.0 days 1 4.0 days 2020 21-Jul-2020 28-Oct-2020\nCCG Ice Breaker 2 2.0 days - - 2019 11-Jul-2019 25-Oct-2019\nCruise/Research 2 4.5 days 3 2.7 days 2018 16-Jul-2018 05-Nov-2018\nPassenger 1 1.0 days - days 2017 04-Jul-2017 02-Nov-2017\nAdventurer - - - -\nTug - - - -\nTotal 10 vessels 12 vessels",
+   "infrastructure": [
+    {
+     "page": "23",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Sealift - Pushout"
+     ],
+     "coords": [
+      [
+       64.13417,
+       -83.26111
+      ],
+      [
+       64.13333,
+       -83.26306
+      ]
+     ],
+     "details": {
+      "Dimensions": "17 m x 35 m",
+      "Approx. Area": "60 m x 120 m",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "24",
+     "title": "Small Craft Harbour - Fixed Dock",
+     "site_types": [
+      "Small Craft Harbour - Fixed Dock",
+      "Small Craft Harbour - General",
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock"
+     ],
+     "coords": [
+      [
+       64.13528,
+       -83.16278
+      ],
+      [
+       64.13222,
+       -83.15944
+      ],
+      [
+       64.13444,
+       -83.16361
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 18 m x 12 m x 3.8 m",
+      "Dimensions": "18 m x 12 m x 3.8 m",
+      "Construction Date": "1998",
+      "Topside Equipment": "1Mt Crane"
+     }
+    },
+    {
+     "page": "25",
+     "title": "Miscellaneous - Bollards",
+     "site_types": [
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       64.13167,
+       -83.16389
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "500 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Gjoa Haven",
+   "dir": "26",
+   "lat": 68.61667,
+   "lon": -95.88333,
+   "location_raw": "68\u00b037' N, 95\u00b053' W",
+   "pop2016": "1324",
+   "pop2021": "1349",
+   "marine_chart": "7787 (Issued: 3-Jul-2022)",
+   "navigable_season": "Late Jul to Early Oct",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "71",
+   "tides": {
+    "Higher High (Large Tide)": "0.8",
+    "Higher High (Mean Tide)": "0.4",
+    "Mean Tide": "0.4",
+    "Lower Low (Mean Tide)": "0.1",
+    "Lower Low (Large Tide)": "-0.1"
+   },
+   "anchorage": {
+    "Bottom": "Sand Excellent",
+    "Shelter": "Good",
+    "Exposure": "None"
+   },
+   "description": "Gjoa Haven is located on the southeastern coast of King William Island. It is also known as Uqsuqtuuq in Inuktitut, meaning \"place of plenty blubber\", referring to the abundance of sea mammals in the area. The community is closely tied to the Northwest Passage, with the English name coming from the Gjoa, which wintered nearby in 1903 during Roald Amundsen\u2019s successful transit of the Northwest Passage. The economy in Gjoa Haven is characterized by traditional subsistence activities such as hunting, fishing and gathering, mixed with wage based activities and tourism.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 2.5 days 2 3.5 days 2021 27-Aug-2021 16-Sep-2021\nTanker 1 7.0 days 1 6.0 days 2020 05-Sep-2020 09-Oct-2020\nCCG Ice Breaker 1 2.0 days 1 2.0 days 2019 03-Aug-2019 04-Oct-2019\nCruise/Research 2 2.5 days 2 2.5 days 2018 03-Sep-2018 12-Oct-2018\nPassenger 7 1.1 days - - 2017 22-Aug-2017 16-Sep-2017\nAdventurer - - - -\nTug 3 2.3 days 2 6.0 days\nTotal 16 vessels 8 vessels",
+   "infrastructure": [
+    {
+     "page": "27",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - General",
+      "Sealift - Timber Bulkhead",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       68.62861,
+       -95.87528
+      ],
+      [
+       68.62722,
+       -95.87833
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 12m x 3.5m 1.6m",
+      "Dimensions": "12m x 3.5m 1.6m",
+      "Approx. Area": "70 m x 20 m, 40 m x 45 m"
+     }
+    },
+    {
+     "page": "28",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock",
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Boat Launch Ramp"
+     ],
+     "coords": [
+      [
+       68.62056,
+       -95.87694
+      ],
+      [
+       68.62,
+       -95.87639
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15m x 5.7m large float, no data on small float",
+      "Dimensions": "15m x 5.7m large float, no data on small float",
+      "Construction Date": "1995",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "29",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       68.61694,
+       -95.86583
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "820 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Grise Fiord",
+   "dir": "30",
+   "lat": 76.41667,
+   "lon": -82.9,
+   "location_raw": "76\u00b025' N, 82\u00b054' W",
+   "pop2016": "129",
+   "pop2021": "144",
+   "marine_chart": "7310 (Issued: 16-Dec-2011)",
+   "navigable_season": "Mid Aug to Mid Sep",
+   "coast_guard": null,
+   "boats": "33",
+   "tides": {
+    "Higher High (Large Tide)": "3.7",
+    "Higher High (Mean Tide)": "3.1",
+    "Mean Tide": "3.1",
+    "Lower Low (Mean Tide)": "0.6",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Good",
+    "Shelter": "Good",
+    "Exposure": "SW"
+   },
+   "description": "Grise Fiord, also known as Aujuittuq, meaning the \u201cplace that never thaws\u201d in Inuktitut, is located at the entrance to a fiord in the southern shores of Ellesmere Island overlooking Jones Sound. It is the northernmost community in Canada and is one of the coldest inhabited places in the world. The community was founded during the High Arctic Relocation when the Federal government moved several Inuit families from Pond Inlet and northern Quebec to Resolute Bay and Grise Fiord from 1953 to 1955. It remains a small traditional Inuit community heavily dependent on subsistence harvesting activities such as hunting and fishing mixed with wage -based activities.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 1 2.0 days 2 2.0 days 2021 26-Aug-2021 08-Sep-2021\nTanker 1 2.0 days 1 4.0 days 2020 27-Jul-2020 09-Sep-2020\nCCG Ice Breaker 1 1.0 days - - 2019 03-Aug-2019 16-Sep-2019\nCruise/Research - - - - 2018 19-Aug-2018 14-Sep-2018\nPassenger 3 1.0 days 2 1.5 days 2017 09-Aug-2017 14-Sep-2017\nAdventurer - - - -\nTug - - - -\nTotal 6 vessels 5 vessels",
+   "infrastructure": [
+    {
+     "page": "31",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       76.4175,
+       -82.89944
+      ]
+     ],
+     "details": {
+      "Approx. Area": "30 m x 40 m, Not Dedicated",
+      "Distance to Hamlet": "In community"
+     }
+    },
+    {
+     "page": "32",
+     "title": "Small Craft Harbour - Floating Dock",
+     "site_types": [
+      "Small Craft Harbour - Floating Dock",
+      "Miscellaneous - Bollards",
+      "Small Craft Harbour - Breakwater",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       76.41917,
+       -82.90972
+      ],
+      [
+       76.41778,
+       -82.9025
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Construction Date": "2010",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Igloolik",
+   "dir": "33",
+   "lat": 69.38333,
+   "lon": -81.8,
+   "location_raw": "69\u00b023' N, 81\u00b048' W",
+   "pop2016": "1744",
+   "pop2021": "2049",
+   "marine_chart": "7486 (Issued: 1-Apr-2022)",
+   "navigable_season": "Early Aug to Mid Oct",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "40",
+   "tides": {
+    "Higher High (Large Tide)": "3.0",
+    "Higher High (Mean Tide)": "2.4",
+    "Mean Tide": "2.4",
+    "Lower Low (Mean Tide)": "0.4",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Sand",
+    "Shelter": "Good",
+    "Exposure": "SE"
+   },
+   "description": "Igloolik is located in Foxe Basin, on a small island just off the northeast corner of Melville Peninsula, near the eastern entry of Fury and Hecla Strait. Spelled as Iglulik in Inuktitut, it means \u201cthere is a house there,\u201d and was named after a cluster of pre-contact sod houses found east of the community. The local economy is mixed, with many residents still relying on subsistence harvesting such as hunting, fishing, and gathering along with wage-based activities. Although it is the second largest community in the Qikiqtani Region it was one of the last to be firmly settled. It is considered an Inuit cultural hub with a mix of cultural traditions from all three regions of the territory, including the Kitikmeot and Kivalliq.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 3.0 days 2 5.5 days 2021 01-Sep-2021 14-Sep-2021\nTanker 1 5.0 days 1 4.0 days 2020 19-Aug-2020 11-Oct-2020\nCCG Ice Breaker 3 2.7 days - - 2019 06-Aug-2018 22-Oct-2019\nCruise/Research - - - - 2018 29-Aug-2018 14-Sep-2018\nPassenger - - - - 2017 21-Aug-2017 26-Sep-2017\nAdventurer - - - -\nTug - - - -\nTotal 6 vessels 3 vessels",
+   "infrastructure": [
+    {
+     "page": "34",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Sealift - Backup Ramp"
+     ],
+     "coords": [
+      [
+       69.3775,
+       -81.79222
+      ]
+     ],
+     "details": {
+      "Approx. Area": "40 m x 130 m"
+     }
+    },
+    {
+     "page": "35",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - General",
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       69.37639,
+       -81.78444
+      ],
+      [
+       69.37667,
+       -81.78417
+      ],
+      [
+       69.3675,
+       -81.79833
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Distance to Hamlet": "1,100 m",
+      "Topside Equipment": "None"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Iqaluit",
+   "dir": "36",
+   "lat": 63.73333,
+   "lon": -68.51667,
+   "location_raw": "63\u00b044' N, 68\u00b031' W",
+   "pop2016": "774",
+   "pop2021": "7429",
+   "marine_chart": "7127 (Issued: 5-Nov-2021)",
+   "navigable_season": "Mid July to Mid Oct",
+   "coast_guard": "CCG Marine Communication and Traffic Service",
+   "boats": "",
+   "tides": {
+    "Higher High (Large Tide)": "11.7",
+    "Higher High (Mean Tide)": "9.8",
+    "Mean Tide": "9.8",
+    "Lower Low (Mean Tide)": "2.2",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Rock",
+    "Shelter": "Poor",
+    "Exposure": "S-SE"
+   },
+   "description": "Iqaluit is the capital city of Nunavut and is located in Koojesse Inlet at the south end of Baffin Island. Previously known as Frobisher Bay, Iqaluit means \u201cplace of many fish\u201d in Inuktitut, referring to its historically abundant fishing grounds. Iqaluit was incorporated as the only city in Nunavut in 2001 following the establishment of Nunavut as a Territory. As the capital, Iqaluit hosts the territorial legislature, and the Iqaluit airport serves as the regional hub for the Qikiqtaaluk region. The community is also home to the Qikiqtani General Hospital, the territory's only hospital, and the Arctic College's Nunatta Campus, which serves the Qikiqtaaluk region.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 11 8.5 days 12 6.3 days 2021 05-Jul-2021 21-Nov-2021\nTanker 5 6.0 days 5 4.0 days 2020 27-Jun-2020 30-Nov-2020\nCCG Ice Breaker 13 3.7 days 11 2.8 days 2019 02-Jul-2019 16-Nov-2019\nCruise/Research 1 2.0 days 2 2.5 days 2018 09-Jul-2018 09-Nov-2018\nPassenger 5 1.0 days 4 1.8 days 2017 09-Jul-2017 22-Nov-2017\nAdventurer - - - -\nTug - - 2 5.0 days\nTotal 35 vessels 36 vessels",
+   "infrastructure": [
+    {
+     "page": "37",
+     "title": "Cargo Terminal - General",
+     "site_types": [
+      "Cargo Terminal - General",
+      "Cargo Terminal - Fixed Dock",
+      "Cargo Terminal - Laydown",
+      "Cargo Terminal - Sealift Ramp"
+     ],
+     "coords": [
+      [
+       63.72167,
+       -68.5175
+      ],
+      [
+       63.72167,
+       -68.5175
+      ],
+      [
+       63.72194,
+       -68.52167
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 112 m x 24 m x 13 m above LLW, 10 m min. depth",
+      "Dimensions": "112 m x 24 m x 13 m above LLW, 10 m min. depth",
+      "Approx. Area": "5.5 ha",
+      "Construction Date": "2022",
+      "Assets": "Laydown Yard, New Fuel Manifold, Fixed Wharf, Sealift",
+      "Topside Equipment": "Constructed",
+      "Site Infrastructure": "Fencing, Lighting, Office"
+     }
+    },
+    {
+     "page": "38",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Cargo Terminal - New Manifold",
+      "Cargo Terminal - Old Manifold",
+      "Cargo Terminal - Bollards",
+      "Miscellaneous - Causeway"
+     ],
+     "coords": [
+      [
+       63.72167,
+       -68.51722
+      ],
+      [
+       63.71889,
+       -68.54
+      ],
+      [
+       63.72778,
+       -68.52611
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 135 m x 15 m high tide ramp, 70m x 15m low tide ramp",
+      "Dimensions": "135 m x 15 m high tide ramp, 70m x 15m low tide ramp",
+      "Distance to Hamlet": "2,800 m",
+      "Topside Equipment": "Gravel surface ramps, parking lot"
+     }
+    },
+    {
+     "page": "39",
+     "title": "Small Craft Harbour - Fixed Dock",
+     "site_types": [
+      "Small Craft Harbour - Fixed Dock",
+      "Small Craft Harbour - General",
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock"
+     ],
+     "coords": [
+      [
+       63.73944,
+       -68.5125
+      ],
+      [
+       63.73972,
+       -68.51194
+      ],
+      [
+       63.74056,
+       -68.51083
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 45m x 12m x 5.5m",
+      "Dimensions": "45m x 12m x 5.5m",
+      "Construction Date": "1998",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "40",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Sealift - Old Laydown",
+      "Sealift - Old Ramp",
+      "Small Craft Harbour - Boat Launch Ramp"
+     ],
+     "coords": [
+      [
+       63.74639,
+       -68.52861
+      ]
+     ],
+     "details": {
+      "Approx. Area": "2.5 ha, DFO property"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Kimmirut",
+   "dir": "41",
+   "lat": 62.85,
+   "lon": -69.86667,
+   "location_raw": "62\u00b051' N, 69\u00b052' W",
+   "pop2016": "389",
+   "pop2021": "426",
+   "marine_chart": "5455 (Issued: 13-Jun-2003)",
+   "navigable_season": "Mid Jul to Mid Nov",
+   "coast_guard": null,
+   "boats": "43",
+   "tides": {
+    "Higher High (Large Tide)": "12.2",
+    "Higher High (Mean Tide)": "10.4",
+    "Mean Tide": "10.4",
+    "Lower Low (Mean Tide)": "2.6",
+    "Lower Low (Large Tide)": "1.0"
+   },
+   "anchorage": {
+    "Bottom": "Clay, Gravel",
+    "Shelter": "Poor",
+    "Exposure": "NW"
+   },
+   "description": "Kimmirut is the southernmost community on Baffin Island and is located at the mouth of the Soper Heritage River overlooking the Glasgow Inlet, approximately 120 km southwest of Iqaluit. Kimmirut, formerly known as Lake Harbour, means \u2018looks like a heel\u2019 in Inuktitut, referring to the shape of a nearby rock outcrop across the water from the community. Inuit have lived in the area for centuries and the community is the site of the first Hudson Bay trading post on Baffin Island, founded in 1911. Today, the economy in Kimmirut is mixed with traditional activities such as hunting, fishing, gathering, and carving as well as wage-based activities.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 3 1.7 days 8 1.6 days 2021 09-Aug-2021 28-Oct-2021\nTanker 1 2.0 days 1 4.0 days 2020 03-Jul-2020 30-Oct-2020\nCCG Ice Breaker 3 1.7 days 1 2.0 days 2019 27-Jul-2019 06-Nov-2019\nCruise/Research - - 3 4.7 days 2018 06-Aug-2018 28-Oct-2018\nPassenger 1 1.0 days - - 2017 10-Jul-2017 27-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 8 vessels 13 vessels",
+   "infrastructure": [
+    {
+     "page": "42",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/ Boat Launch",
+      "Sealift - General",
+      "Miscellaneous - Breakwater"
+     ],
+     "coords": [
+      [
+       62.84722,
+       -69.86972
+      ],
+      [
+       62.84889,
+       -69.86833
+      ]
+     ],
+     "details": {
+      "Approx. Area": "20 m x 30 m",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "43",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold",
+      "Miscellaneous - Bollards"
+     ],
+     "coords": [
+      [
+       62.84083,
+       -69.86833
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "720 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Kinngait",
+   "dir": "44",
+   "lat": 64.23333,
+   "lon": -76.55,
+   "location_raw": "64\u00b014' N, 76\u00b033' W",
+   "pop2016": "1441",
+   "pop2021": "1396",
+   "marine_chart": "5451 (Issued: 29-May-2015)",
+   "navigable_season": "End Jul to Mid Nov",
+   "coast_guard": null,
+   "boats": "116",
+   "tides": {
+    "Higher High (Large Tide)": "8.5",
+    "Lower Low (Mean Tide)": "1.7",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Gravel Good",
+    "Shelter": "Poor",
+    "Exposure": "NW"
+   },
+   "description": "Kinngait, formerly known as Cape Dorset, is located on the north side of Dorset Island, off the Foxe Peninsula at the southwestern tip of Baffin Island, facing Mallik Island. At low tide, a natural berm located west of the community joins the two islands. Kinngait, meaning \u201cwhere the hills are\u201d in Inuktitut, refers to the scenic hills that surround the community. The economy of Kinngait is characterized by traditional subsistence activities such as hunting, fishing, gathering, and carving, mixed with wage based activities such as tourism, government services and arts and crafts.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 5 2.8 days 5 2.2 days 2021 01-Jul-2021 26-Oct-2021\nTanker 1 4.0 days 1 3.0 days 2020 18-Jul-2020 27-Oct-2020\nCCG Ice Breaker 1 4.0 days - - 2019 14-Jul-2019 10-Nov-2019\nCruise/Research - - 1 2.0 days 2018 15-Jul-2018 03-Nov-2018\nPassenger 1 2.0 days 1 1.0 days 2017 01-Jul-2017 04-Nov-2017\nAdventurer - - - -\nTug - - - -\nTotal 8 vessels 8 vessels",
+   "infrastructure": [
+    {
+     "page": "45",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Future Sealift - Laydown and Ramp",
+      "Sealift - General"
+     ],
+     "coords": [
+      [
+       64.2325,
+       -76.54556
+      ]
+     ],
+     "details": {
+      "Approx. Area": "40 m x 60 m",
+      "Distance to Hamlet": "In community"
+     }
+    },
+    {
+     "page": "46",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Floating Dock",
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold",
+      "Miscellaneous - Fixed Dock"
+     ],
+     "coords": [
+      [
+       64.23861,
+       -76.52528
+      ],
+      [
+       64.23139,
+       -76.54917
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Construction Date": "2010",
+      "Distance to Hamlet": "1,150 m",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Kugaaruk",
+   "dir": "47",
+   "lat": 68.4,
+   "lon": -89.71667,
+   "location_raw": "68\u00b024', 89\u00b043'",
+   "pop2016": "933",
+   "pop2021": "1033",
+   "marine_chart": "7578 (Issued: 26-Aug-2022)",
+   "navigable_season": "Mid Aug to Mid Sep",
+   "coast_guard": null,
+   "boats": "150",
+   "tides": {
+    "Higher High (Large Tide)": "3.7",
+    "Higher High (Mean Tide)": "2.8",
+    "Mean Tide": "2.8",
+    "Lower Low (Mean Tide)": "0.4",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Clay, Boulders",
+    "Shelter": "Good",
+    "Exposure": "W-NW"
+   },
+   "description": "Kugaaruk, formerly known as Pelly Bay, is located on the Southeastern shore of Pelly Pay, South of the Gulf of Boothia. Kugaaruk means \u2018little stream\u201d. The community is also known as Arviligjuaq in Inuktitut, meaning \u201cplace of many bowhead whales\u201d. It was one of the last indigenous northern people to have contact with Europeans, with residents following a nomadic lifestyle until the 1970s. The economy is still based largely on traditional subsistence activities such as hunting, fishing and gathering mixed with some wage-based activities.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 1 6.0 days 1 4.0 days 2021 01-Sep-2021 11-Sep-2021\nTanker 1 3.0 days 1 4.0 days 2020 25-Aug-2020 12-Sep-2020\nCCG Ice Breaker - - 3 1.7 days 2019 02-Sep-2019 13-Sep-2019\nCruise/Research - - - - 2018 23-Aug-2018 19-Sep-2018\nPassenger - - 3 2.0 days 2017 24-Aug-2017 19-Sep-2017\nAdventurer - - - -\nTug - - - -\nTotal 2 vessels 8 vessels",
+   "infrastructure": [
+    {
+     "page": "48",
+     "title": "New Sealift - Laydown",
+     "site_types": [
+      "New Sealift - Laydown",
+      "New Sealift - Ramp",
+      "New Sealift - General",
+      "Old Sealift - Laydown"
+     ],
+     "coords": [
+      [
+       68.51722,
+       -89.835
+      ],
+      [
+       68.52889,
+       -89.83306
+      ]
+     ],
+     "details": {
+      "Approx. Area": "50 m x 60 m"
+     }
+    },
+    {
+     "page": "49",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Old Sealift - Ramp/Boat Launch",
+      "Old Sealift - Floating Dock",
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Boat Launch Ramp"
+     ],
+     "coords": [],
+     "details": {
+      "Dimensions": "15 m x 5.7 m",
+      "Construction Date": "2010",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "50",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       68.52639,
+       -89.8325
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "720 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Kugluktuk",
+   "dir": "51",
+   "lat": 67.83333,
+   "lon": -115.08333,
+   "location_raw": "67\u00b050' N, 115\u00b005' W",
+   "pop2016": "1491",
+   "pop2021": "1382",
+   "marine_chart": "7777 (Issued: 15-May-2015)",
+   "navigable_season": "Late Jun to Early Oct",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "188",
+   "tides": {
+    "Higher High (Large Tide)": "0.6",
+    "Higher High (Mean Tide)": "0.4",
+    "Mean Tide": "0.4",
+    "Lower Low (Mean Tide)": "0.2",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Silt good",
+    "Shelter": "poor",
+    "Exposure": "NE-NW"
+   },
+   "description": "Kugluktuk is located at the mouth of the Coppermine River. Known as Qurluktuk, meaning \u201cplace of moving water\u201d in the local language Inuinnaqtun, which is closely tied to Inuktitut. It is the westernmost community in Nunavut and is located north of the arctic circle despite being on the mainland. Christian Klengenberg established a local trading post in 1916, but the Hudson\u2019s Bay Company did not arrive until 1927. There was extensive mining exploration during the late 1920s centered in Kugluktuk. Presently, the economy is characterized by traditional subsistence activities such as hunting, fishing and gathering, mixed with wage-based activities.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 1.5 days 2 3.0 days 2021 31-Jul-2021 27-Sep-2021\nTanker 1 7.0 days 1 8.0 days 2020 31-Aug-2020 16-Sep-2020\nCCG Ice Breaker 4 3.0 days 4 4.0 days 2019 11-Aug-2019 04-Oct-2019\nCruise/Research - - 1 1.0 days 2018 14-Aug-2018 11-Oct-2018\nPassenger 1 1.0 days - - 2017 07-Aug-2017 06-Oct-2017\nAdventurer - - - -\nTug 1 2.0 days - -\nTotal 9 vessels 8 vessels",
+   "infrastructure": [
+    {
+     "page": "52",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Sealift - Timber Bulkhead"
+     ],
+     "coords": [
+      [
+       67.82417,
+       -115.1325
+      ],
+      [
+       67.825,
+       -115.13472
+      ]
+     ],
+     "details": {
+      "Dimensions": "12.5m x 2.5m x 3m",
+      "Approx. Area": "90 m x 125 m",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "53",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Sealift - Breakwater",
+      "Sealift - Manifold",
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Floating Dock"
+     ],
+     "coords": [
+      [
+       67.82639,
+       -115.135
+      ],
+      [
+       67.82417,
+       -115.13444
+      ],
+      [
+       67.82889,
+       -115.10194
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Construction Date": "2005",
+      "Distance to Hamlet": "1,600 m",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "54",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Boat Launch Ramp"
+     ],
+     "coords": [],
+     "details": {}
+    }
+   ]
+  },
+  {
+   "name": "Naujaat",
+   "dir": "55",
+   "lat": 66.5217,
+   "lon": -86.2367,
+   "location_raw": "66\u00b031' N, 85\u00b015' W",
+   "pop2016": "1082",
+   "pop2021": "1225",
+   "marine_chart": "7430 (Issued: 21-May-76)",
+   "navigable_season": "Mid July to Late Sep",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "101",
+   "tides": {
+    "Higher High (Large Tide)": "6.4",
+    "Higher High (Mean Tide)": "5.3",
+    "Mean Tide": "5.3",
+    "Lower Low (Mean Tide)": "1.4",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Gravel, Rock",
+    "Shelter": "Good, Fair",
+    "Exposure": "S"
+   },
+   "description": "Naujaat, formerly known as Repulse Bay, means \u201cseagull nesting place\u201d in Inuktitut after the nesting grounds located on cliffs 5km north of the community where a variety of birds begin hatching each June. The community is located directly on the arctic circle at the north end of Roes Welcome Sound, which separates Southampton Island from the mainland. The community continues to rely on traditional activities such as subsistence hunting, fishing, trapping, and carving mixed with wage-based activities such as mining exploration and tourism. Naujaat is known for its abundant narwhal population which attracts many visitors and hunters from nearby communities.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 3 1.3 days 3 2.3 days 2021 07-Sep-2021 07-Oct-2021\nTanker 1 5.0 days 1 4.0 days 2020 23-Aug-2020 14-Oct-2020\nCCG Ice Breaker - - 1 1.0 days 2019 14-Aug-2019 23-Oct-2019\nCruise/Research 1 4.0 days - - 2018 03-Sep-2018 17-Oct-2018\nPassenger - - - - 2017 27-Aug-2017 09-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 5 vessels 5 vessels",
+   "infrastructure": [
+    {
+     "page": "56",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Miscellaneous - Floating Dock"
+     ],
+     "coords": [
+      [
+       66.52194,
+       -86.23639
+      ]
+     ],
+     "details": {
+      "Dimensions": "15m x 5.7m",
+      "Approx. Area": "30 m x 70 m",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "57",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Boat Launch Ramp",
+      "Miscellaneous - Manifold",
+      "Miscellaneous - Manifold Headland Pipeline",
+      "Miscellaneous - Bollards"
+     ],
+     "coords": [
+      [
+       66.52611,
+       -86.2425
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "In community"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Pangnirtung",
+   "dir": "58",
+   "lat": 66.15,
+   "lon": -65.73333,
+   "location_raw": "66\u00b009' N, 65\u00b044' W",
+   "pop2016": "1481",
+   "pop2021": "1504",
+   "marine_chart": "7150 (Issued: 2-Nov-18)",
+   "navigable_season": "Late Aug to Early Sep",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "",
+   "tides": {
+    "Higher High (Large Tide)": "7.6",
+    "Higher High (Mean Tide)": "6.3",
+    "Mean Tide": "6.3",
+    "Lower Low (Mean Tide)": "1.5",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Rock, Gravel Poor",
+    "Shelter": "Poor",
+    "Exposure": "N-NE, All Storms"
+   },
+   "description": "Pangnirtung, also known as Panniqtuuq in Inuktitut, meaning \u201cthe place of bull caribou,\u201d is located on the north side of Cumberland Sound. Pangnirtung is the southern gateway to Auyuittuq National Park where Mount Thor, the world\u2019s tallest and steepest uninterrupted cliff face is located. The local economy can be characterized as a mix of traditional activities such as subsistence hunting, fishing, and gathering, carving, weaving and wage based economic activities. Most of the wage-based activities come from the community owned and operated fish plant which exports Turbot and Char globally.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 5 2.2 days 4 2.8 days 2021 29-Jul-2021 29-Oct-2021\nTanker 1 4.0 days 1 4.0 days 2020 26-Jul-2020 23-Oct-2020\nCCG Ice Breaker 1 4.0 days - - 2019 29-Jul-2019 16-Oct-2019\nCruise/Research 1 1.0 days 1 4.0 days 2018 04-Aug-2018 28-Oct-2018\nPassenger - - 1 1.0 days 2017 27-Jul-2017 08-Nov-2017\nAdventurer - - - -\nTug - - - -\nTotal 8 vessels 7 vessels",
+   "infrastructure": [
+    {
+     "page": "59",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       66.14972,
+       -65.70028
+      ]
+     ],
+     "details": {
+      "Approx. Area": "150 m x 100 m"
+     }
+    },
+    {
+     "page": "60",
+     "title": "Small Craft Harbour - Fixed Dock",
+     "site_types": [
+      "Small Craft Harbour - Fixed Dock",
+      "Small Craft Harbour - Floating Dock",
+      "Small Craft Harbour - Breakwater"
+     ],
+     "coords": [
+      [
+       66.14972,
+       -65.70611
+      ],
+      [
+       66.14917,
+       -65.70333
+      ],
+      [
+       66.14833,
+       -65.70361
+      ],
+      [
+       66.14972,
+       -65.70611
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 30 m x 31.5 m x 14.4 m",
+      "Dimensions": "30 m x 31.5 m x 14.4 m",
+      "Construction Date": "2013",
+      "Topside Equipment": "Cleats, Ladders ."
+     }
+    }
+   ]
+  },
+  {
+   "name": "Pond Inlet",
+   "dir": "61",
+   "lat": 72.7,
+   "lon": -78.0,
+   "location_raw": "72\u00b042' N, 78\u00b000' W",
+   "pop2016": "1617",
+   "pop2021": "1555",
+   "marine_chart": "7212 (Issued: 6-Jul-18)",
+   "navigable_season": "Mid Aug to Late Sep",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "",
+   "tides": {
+    "Higher High (Large Tide)": "2.3",
+    "Higher High (Mean Tide)": "1.9",
+    "Mean Tide": "1.9",
+    "Lower Low (Mean Tide)": "0.4",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Mud, Sand Good",
+    "Shelter": "Poor",
+    "Exposure": "SE-SW, NW"
+   },
+   "description": "Pond Inlet is located on the North-eastern tip of Baffin Island, directly across from Bylot Island. It is also known as 'Mittimatalik', some believing it means \u201cthe landing place\u201d referring to a large rock along the shoreline or \u201cthe place where Mittima is buried\u201d after an unknown hunter presumed to be buried there. The economy in Pond Inlet is characterized by traditional subsistence activities such as hunting, fishing, and gathering mixed with wage activities. The community also sees cruise traffic and tourism as it is often a first or last call by vessels on the Northwest Passage and adjacent to Sirmilik National Park.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 4 2.5 days 7 2.0 days 2021 02-Aug-2021 07-Oct-2021\nTanker 3 3.7 days 3 4.0 days 2020 06-Aug-2020 30-Sep-2020\nCCG Ice Breaker 4 1.5 days 2 1.0 days 2019 26-Jul-2019 17-Oct-2019\nCruise/Research 1 2.0 days 1 3.0 days 2018 31-Jul-2018 07-Oct-2018\nPassenger 19 1.1 days 24 1.0 days 2017 28-Jul-2017 07-Oct-2017\nAdventurer 3 2.3 days 3 4.7 days\nTug - - - -\nTotal 34 vessels 40 vessels",
+   "infrastructure": [
+    {
+     "page": "62",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       72.695,
+       -77.98278
+      ]
+     ],
+     "details": {
+      "Approx. Area": "100 m x 100 m"
+     }
+    },
+    {
+     "page": "63",
+     "title": "Small Craft Harbour - Fixed Dock",
+     "site_types": [
+      "Small Craft Harbour - Fixed Dock",
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock",
+      "Small Craft Harbour - Boat Launch Ramp"
+     ],
+     "coords": [
+      [
+       72.69611,
+       -77.98444
+      ],
+      [
+       72.69611,
+       -77.9825
+      ],
+      [
+       72.69667,
+       -77.98
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 40 m x 28 m x 4.3 m above LLW, 3.5 m min depth",
+      "Dimensions": "40 m x 28 m x 4.3 m above LLW, 3.5 m min depth",
+      "Construction Date": "2021",
+      "Topside Equipment": "Cleats, Ladders"
+     }
+    },
+    {
+     "page": "64",
+     "title": "Miscellaneous - Bollards",
+     "site_types": [
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       72.70139,
+       -77.96361
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "300 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Qikiqtarjuaq",
+   "dir": "65",
+   "lat": 67.53333,
+   "lon": -64.01667,
+   "location_raw": "67\u00b032' N, 64\u00b001' W",
+   "pop2016": "598",
+   "pop2021": "593",
+   "marine_chart": "7184 (Issued: 31-Aug-12)",
+   "navigable_season": "Mid Jul to Mid Oct",
+   "coast_guard": null,
+   "boats": "52",
+   "tides": {
+    "Higher High (Large Tide)": "1.5",
+    "Higher High (Mean Tide)": "1.2",
+    "Mean Tide": "1.2",
+    "Lower Low (Mean Tide)": "0.3",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Mud, Sand, Gravel",
+    "Shelter": "Good",
+    "Exposure": "S-SW"
+   },
+   "description": "Qikiqtarjuaq is located on the Broughton Island which is located 4 km off the east coast of Baffin Island in Davis Strait. Qikiqtarjuaq, formerly known as Broughton island, means \u201cbig island\u201d in Inuktitut. It is 100 km north of the Arctic Circle. The economy is a mix of tradition subsistence activities such as hunting, fishing and gathering with wage-based activities. Qikiqtarjuaq is the northern gateway to Auyuittuq National Park where Mount Thor, the world\u2019s tallest and steepest uninterrupted cliff face is located.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 2.0 days 2 3.0 days 2021 27-Aug-2021 18-Nov-2021\nTanker 2 1.5 days 1 5.0 days 2020 06-Aug-2020 20-Oct-2020\nCCG Ice Breaker 1 3.0 days 2 .2 days 2019 05-Aug-2019 15-Oct-2019\nCruise/Research - - 1 1.0 days 2018 19-Jul-2018 28-Oct-2018\nPassenger 1 2.0 days 2 1.5 days 2017 06-Aug-2017 25-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 6 vessels 8 vessels",
+   "infrastructure": [
+    {
+     "page": "66",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Alternative Sealift - Laydown"
+     ],
+     "coords": [
+      [
+       67.56056,
+       -64.02361
+      ],
+      [
+       67.55792,
+       -64.02858
+      ]
+     ],
+     "details": {
+      "Approx. Area": "20 m x 80 m",
+      "Distance to Hamlet": "In community"
+     }
+    },
+    {
+     "page": "67",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock",
+      "Small Craft Harbour - Boat Launch Ramp",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       67.55472,
+       -64.03139
+      ],
+      [
+       67.55528,
+       -64.03083
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m large float and 7 m x 3.5 m small float",
+      "Dimensions": "15 m x 5.7 m large float and 7 m x 3.5 m small float",
+      "Construction Date": "1994",
+      "Topside Equipment": "Light poles"
+     }
+    },
+    {
+     "page": "68",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       67.53278,
+       -64.03278
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "2,700 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Rankin Inlet",
+   "dir": "69",
+   "lat": 62.81667,
+   "lon": -92.08333,
+   "location_raw": "62\u00b049' N, 92\u00b005' W",
+   "pop2016": "2842",
+   "pop2021": "2975",
+   "marine_chart": "5628 (Issued: 8-Aug-98)",
+   "navigable_season": "Mid Jul to Mid Oct",
+   "coast_guard": "CCG Arctic Marine Response Station",
+   "boats": "200",
+   "tides": {
+    "Higher High (Large Tide)": "4.6",
+    "Higher High (Mean Tide)": "3.8",
+    "Mean Tide": "3.8",
+    "Lower Low (Mean Tide)": "0.8",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Gravel, Clay",
+    "Shelter": "Good",
+    "Exposure": "NW, SW"
+   },
+   "description": "",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 19 5.9 days 23 4.0 days 2021 30-Jun-2021 31-Oct-2021\nTanker 10 6.5 days 9 8.3 days 2020 09-Jul-2020 01-Nov-2020\nCCG Ice Breaker - - - - 2019 06-Jul-2019 31-Oct-2019\nCruise/Research - - - - 2018 01-Jul-2018 23-Oct-2018\nPassenger - - - - 2017 30-Jun-2017 01-Nov-2017\nAdventurer - - - -\nTug 1 3.0 days 4 2.3 days\nTotal 30 vessels 36 vessels",
+   "infrastructure": [
+    {
+     "page": "70",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Sealift - Pushout"
+     ],
+     "coords": [
+      [
+       62.80028,
+       -92.08917
+      ],
+      [
+       62.79861,
+       -92.09028
+      ]
+     ],
+     "details": {
+      "Dimensions": "35m x 35m",
+      "Approx. Area": "80 m x 110 m + 1.5 ha",
+      "Distance to Hamlet": "850 m",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "71",
+     "title": "Small Craft Harbour - Fixed Dock",
+     "site_types": [
+      "Small Craft Harbour - Fixed Dock",
+      "Small Craft Harbour - General",
+      "Small Craft Harbour - Floating Dock",
+      "Small Craft Harbour - Boat Launch Ramp"
+     ],
+     "coords": [
+      [
+       62.81222,
+       -92.07167
+      ],
+      [
+       62.81306,
+       -92.07278
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 39m x 8m x 4.5m",
+      "Dimensions": "39m x 8m x 4.5m",
+      "Construction Date": "1995",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "72",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Community Tanks - Manifold",
+      "Powerplant Tanks - Bollards",
+      "Community Tanks - Bollards"
+     ],
+     "coords": [
+      [
+       62.80972,
+       -92.065
+      ],
+      [
+       62.81583,
+       -92.07611
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "1,000 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Resolute Bay",
+   "dir": "73",
+   "lat": 74.68333,
+   "lon": -94.88333,
+   "location_raw": "74\u00b041' N, 94\u00b053' W",
+   "pop2016": "198",
+   "pop2021": "183",
+   "marine_chart": "7511 (Issued: 23-Oct-15)",
+   "navigable_season": "Mid Aug to Mid Sep",
+   "coast_guard": null,
+   "boats": "15",
+   "tides": {
+    "Higher High (Mean Tide)": "1.6",
+    "Mean Tide": "1.6",
+    "Lower Low (Mean Tide)": "0.4",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Clay, Mud, Gravel, Shale",
+    "Shelter": "Poor",
+    "Exposure": "Exposed"
+   },
+   "description": "",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 3.5 days 2 4.0 days 2021 14-Aug-2021 15-Oct-2021\nTanker 1 3.0 days 1 3.0 days 2020 01-Aug-2020 06-Sep-2020\nCCG Ice Breaker 2 2.0 days 1 1.0 days 2019 05-Aug-2019 21-Sep-2019\nCruise/Research - - - - 2018 24-Aug-2018 10-Sep-2018\nPassenger 2 1.5 days - - 2017 05-Aug-2017 26-Sep-2017\nAdventurer - - - -\nTug - - - -\nTotal 7 vessels 4 vessels",
+   "infrastructure": [
+    {
+     "page": "74",
+     "title": "Description:",
+     "site_types": [
+      "Sealift - General",
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Miscellaneous - Floating Dock"
+     ],
+     "coords": [
+      [
+       74.685,
+       -94.89056
+      ]
+     ],
+     "details": {
+      "Dimensions": "15m x 5.7m",
+      "Approx. Area": "200 m x 200 m",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "75",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       74.68389,
+       -94.89056
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "2,350 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Sanikiluaq",
+   "dir": "76",
+   "lat": 56.55,
+   "lon": -79.23333,
+   "location_raw": "56\u00b033' N, 79\u00b014' W",
+   "pop2016": "882",
+   "pop2021": "1010",
+   "marine_chart": "5505 (Issued: 4-Aug-17)",
+   "navigable_season": "Early Jul to Early Oct",
+   "coast_guard": null,
+   "boats": "45",
+   "tides": {
+    "Higher High (Large Tide)": "1.4",
+    "Higher High (Mean Tide)": "1.1",
+    "Mean Tide": "1.1",
+    "Lower Low (Mean Tide)": "0.4",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Mud, Clay, Shingles, Small Boulders",
+    "Shelter": "Poor",
+    "Exposure": "N-NW"
+   },
+   "description": "Sanikiluaq, the southernmost Inuit community in Nunavut, is located on the north coast of Flaherty Island. Flaherty Island is the largest island of the Belcher Islands group in Hudson Bay in the Qikiqtaaluk Region of Nunavut. The economy in Sanikiluaq can be characterized as a combination of traditional activities such as: subsistence hunting, fishing, trapping and gathering, soap stone carving, basket weaving, and wage based economic activities. Harvesting remains an essential part of life in Sanikiluaq. Of particular importance to the community, the eider duck not only provides traditional subsistence, but the bird\u2019s feathers and skins are used to create traditional parkas unique to the Inuit of this region.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 4 2.0 days 3 2.7 days 2021 22-Jul-2021 21-Oct-2021\nTanker 1 3.0 days 1 3.0 days 2020 19-Jul-2020 29-Oct-2020\nCCG Ice Breaker 1 3.0 days - - 2019 15-Jul-2019 13-Oct-2019\nCruise/Research - - - - 2018 02-Aug-2018 30-Oct-2018\nPassenger - - - - 2017 20-Jul-2017 24-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 6 vessels 4 vessels",
+   "infrastructure": [
+    {
+     "page": "77",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       56.54278,
+       -79.22861
+      ]
+     ],
+     "details": {
+      "Approx. Area": "25 m x 75 m"
+     }
+    },
+    {
+     "page": "78",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - Breakwater",
+      "Small Craft Harbour - Floating Dock",
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       56.54528,
+       -79.22556
+      ],
+      [
+       56.54694,
+       -79.21667
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 2.4 m x 6.7 m main floats, 1.2 m x 6.1 m finger floats",
+      "Dimensions": "2.4 m x 6.7 m main floats, 1.2 m x 6.1 m finger floats",
+      "Construction Date": "1993",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "Power Poles"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Sanirajak",
+   "dir": "79",
+   "lat": 68.76667,
+   "lon": -81.21667,
+   "location_raw": "68\u00b046' N, 81\u00b013' W",
+   "pop2016": "848",
+   "pop2021": "891",
+   "marine_chart": "7485 (Issued: 11-Mar-22)",
+   "navigable_season": "Late Aug to Mid Sep",
+   "coast_guard": "CCG Auxiliary",
+   "boats": "44",
+   "tides": {
+    "Higher High (Large Tide)": "1.5",
+    "Higher High (Mean Tide)": "1.2",
+    "Mean Tide": "1.2",
+    "Lower Low (Mean Tide)": "0.3",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Clay, Sand, Gravel, Shingles Fair",
+    "Shelter": "Poor",
+    "Exposure": "SSW-NE"
+   },
+   "description": "Sanirajak is located on Foxe Basin on the eastern side of Melville Peninsula. Known as Hall Beach until 2020, Sanirajak means \u201cthe shoreline\u201d in Inuktitut. The community started when a NORAD Distant Early Warning station, which is still active today, was constructed in 1957, however there is evidence of it being one of the oldest inhabited areas in the region with archeological sites dating back to the 13th century. The economy is a mix of traditional substance-based activities such as gathering, hunting and fishing with waged-based activities primarily in government, sales and trades. The area has an abundance of arctic char, seals, narwhals, belugas, bowhead whales and the largest population of walruses in the arctic.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 2.0 days 2 2.5 days 2021 03-Sep-2021 10-Oct-2021\nTanker 1 5.0 days 1 6.0 days 2020 21-Aug-2020 22-Sep-2020\nCCG Ice Breaker - - - - 2019 19-Aug-2019 18-Sep-2019\nCruise/Research - - - - 2018 09-Sep-2018 16-Sep-2018\nPassenger - - - - 2017 23-Aug-2017 23-Sep-2017\nAdventurer - - - -\nTug - - - -\nTotal 3 vessels 3 vessels",
+   "infrastructure": [
+    {
+     "page": "80",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Miscellaneous - Floating Dock"
+     ],
+     "coords": [
+      [
+       68.78667,
+       -81.22611
+      ],
+      [
+       68.82167,
+       -81.27111
+      ]
+     ],
+     "details": {
+      "Dimensions": "15 m x 5.7 m",
+      "Approx. Area": "70 m x 30 m",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "81",
+     "title": "Miscellaneous - Bollards",
+     "site_types": [
+      "Miscellaneous - Bollards",
+      "Miscellaneous - Manifold"
+     ],
+     "coords": [
+      [
+       68.76111,
+       -81.2125
+      ]
+     ],
+     "details": {
+      "Distance to Hamlet": "3,000 m"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Taloyoak",
+   "dir": "82",
+   "lat": 69.5333,
+   "lon": -93.5167,
+   "location_raw": "69\u00b032' N, 93\u00b031' S",
+   "pop2016": "1029",
+   "pop2021": "934",
+   "marine_chart": "7770 (Issued: 2-Nov-18)",
+   "navigable_season": "Late Jul to Late Sep",
+   "coast_guard": null,
+   "boats": "58",
+   "tides": {
+    "Higher High (Large Tide)": "0.7",
+    "Higher High (Mean Tide)": "0.4",
+    "Mean Tide": "0.4",
+    "Lower Low (Mean Tide)": "0.1",
+    "Lower Low (Large Tide)": "0.0"
+   },
+   "anchorage": {
+    "Bottom": "Good",
+    "Shelter": "Good",
+    "Exposure": "SW"
+   },
+   "description": "Taloyoak is the northern most community on Canada\u2019s mainland located on the southwestern cost of the Boothia Peninsula in the Northwest Passage. Previously known as Spence Bay, Taloyoak means \u201clarge Caribou hunting blind\u201d in Inuktitut. The name refers to screens build with piled stones along the caribou migration routes. The economy is a is characterized by traditional subsistence activities such as hunting, fishing and gathering, mixed with carving and handicrafts and wage-based activities. The community is famous for \u201cPacking Dolls\u201d which are hand sewn animals dressed as women with young in the hoods of their amautiit a traditional parka.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 2 2.0 days 2 2.5 days 2021 24-Aug-2021 20-Sep-2021\nTanker 1 3.0 days 1 5.0 days 2020 01-Sep-2020 17-Sep-2020\nCCG Ice Breaker 1 1.0 days - - 2019 14-Aug-2019 14-Sep-2019\nCruise/Research - - - - 2018 21-Sep-2018 30-Sep-2018\nPassenger 2 1.0 days - - 2017 29-Aug-2017 20-Sep-2017\nAdventurer - - - -\nTug - - - -\nTotal 6 vessels 3 vessels",
+   "infrastructure": [
+    {
+     "page": "83",
+     "title": "Sealift - Laydown",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp",
+      "Sealift - General",
+      "Sealift - Timber Bulkhead"
+     ],
+     "coords": [
+      [
+       69.5375,
+       -93.51861
+      ],
+      [
+       69.53694,
+       -93.52222
+      ]
+     ],
+     "details": {
+      "Dimensions": "15 m x 3.5 m x 2 m",
+      "Approx. Area": "15 m x 90 m",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "None"
+     }
+    },
+    {
+     "page": "84",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Small Craft Harbour - General",
+      "Small Craft Harbour - Floating Dock",
+      "Small Craft Harbour - Boat Launch Ramp",
+      "Sealift - Manifold"
+     ],
+     "coords": [
+      [
+       69.53361,
+       -93.53
+      ],
+      [
+       69.53722,
+       -93.52167
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m",
+      "Dimensions": "15 m x 5.7 m",
+      "Distance to Hamlet": "In community",
+      "Topside Equipment": "1 Mt Crane"
+     }
+    },
+    {
+     "page": "85",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Bollards"
+     ],
+     "coords": [],
+     "details": {}
+    }
+   ]
+  },
+  {
+   "name": "Whale Cove",
+   "dir": "86",
+   "lat": 62.16667,
+   "lon": -92.56667,
+   "location_raw": "62\u00b010' N, 92\u00b034' W",
+   "pop2016": "435",
+   "pop2021": "470",
+   "marine_chart": "5642 (Issued: 19-Apr-02)",
+   "navigable_season": "Mid Jul to Mid Oct",
+   "coast_guard": null,
+   "boats": "17",
+   "tides": {
+    "Higher High (Large Tide)": "4.2",
+    "Higher High (Mean Tide)": "3.5",
+    "Mean Tide": "3.5",
+    "Lower Low (Mean Tide)": "0.8",
+    "Lower Low (Large Tide)": "0.1"
+   },
+   "anchorage": {
+    "Bottom": "Gravel, Sand, Small Boulders",
+    "Shelter": "Poor",
+    "Exposure": "E through W"
+   },
+   "description": "Whale Cove is located on the western coast of the Hudson Bay, south of Rankin Inlet. The community is also known as Tikirarjuaq, which means \u201cplace where many gather\u201d or \u201cthe long point of the peninsula\u201d in Inuktitut. Whale Cove has some of the earliest contact between Europeans and Inuit dating back to 1611, with The Hudson\u2019s Bay Company establishing a trading post in the 1700s. The hamlet was formed during the Keewatin Famine, when the Canadian government relocated survivors of the famine. The community continues to rely on traditional activities such as subsistence hunting, fishing, trapping, and carving mixed with wage-based activities.",
+   "shipping": "Shipping Statistics*\n2019 2018\nVessel Calls Avg. Stay Calls Avg. Stay Year First Ship Call Last Ship Call\nCargo 5 1.6 days 5 1.6 days 2021 03-Jul-2021 24-Oct-2021\nTanker 4 3.0 days 1 3.0 days 2020 11-Jul-2020 19-Oct-2020\nCCG Ice Breaker - - - - 2019 12-Jul-2019 29-Oct-2019\nCruise/Research - - - - 2018 18-Jul-2018 21-Oct-2018\nPassenger - - - - 2017 05-Jul-2017 25-Oct-2017\nAdventurer - - - -\nTug - - - -\nTotal 9 vessels 6 vessels",
+   "infrastructure": [
+    {
+     "page": "87",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Sealift - Laydown",
+      "Sealift - Ramp/Boat Launch",
+      "Sealift - General",
+      "Small Craft Harbour - General"
+     ],
+     "coords": [
+      [
+       62.17083,
+       -92.56861
+      ]
+     ],
+     "details": {
+      "Approx. Area": "15 m x 40 m",
+      "Distance to Hamlet": "In community"
+     }
+    },
+    {
+     "page": "88",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Abandoned Sealift - General",
+      "Abandoned Sealift - Laydown",
+      "Sealift - Fixed Dock",
+      "Sealift - Floating Dock"
+     ],
+     "coords": [
+      [
+       62.1725,
+       -92.56306
+      ],
+      [
+       62.17056,
+       -92.56972
+      ],
+      [
+       62.17056,
+       -92.56972
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 15 m x 5.7 m x 1.1 m",
+      "Dimensions": "15 m x 5.7 m x 1.1 m",
+      "Approx. Area": "50 m x 50 m"
+     }
+    },
+    {
+     "page": "89",
+     "title": "Community Infrastructure",
+     "site_types": [
+      "Miscellaneous - Manifold",
+      "Abandoned Sealift - Pushout",
+      "Abandoned Sealift - Ramp"
+     ],
+     "coords": [
+      [
+       62.16806,
+       -92.57833
+      ],
+      [
+       62.17083,
+       -92.56861
+      ],
+      [
+       62.17222,
+       -92.56278
+      ]
+     ],
+     "details": {
+      "Dimension": "s: 60 m x 12 m",
+      "Dimensions": "60 m x 12 m",
+      "Slope": "Not applicable; natural beach",
+      "Surface": "Gravel/Boulders",
+      "Construction Date": "1995",
+      "Distance to Hamlet": "450 m",
+      "Topside Equipment": "None"
+     }
+    }
+   ]
+  }
+ ]
+}
